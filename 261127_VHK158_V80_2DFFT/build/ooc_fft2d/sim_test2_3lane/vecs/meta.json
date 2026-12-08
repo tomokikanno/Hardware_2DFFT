@@ -1,0 +1,37 @@
+{
+  "N": 1024,
+  "num_lanes": 3,
+  "num_frames": 2,
+  "frames": {
+    "0_0": {
+      "desc": "2D_multi_sinusoid",
+      "expected_peak_kr": 17,
+      "expected_peak_kc": 43
+    },
+    "0_1": {
+      "desc": "2D_fresnel_chirp_plus_impulse_tone",
+      "expected_peak_kr": 257,
+      "expected_peak_kc": 129
+    },
+    "1_0": {
+      "desc": "2D_multi_sinusoid",
+      "expected_peak_kr": 89,
+      "expected_peak_kc": 137
+    },
+    "1_1": {
+      "desc": "2D_fresnel_chirp_plus_impulse_tone",
+      "expected_peak_kr": 521,
+      "expected_peak_kc": 389
+    },
+    "2_0": {
+      "desc": "2D_multi_sinusoid",
+      "expected_peak_kr": 331,
+      "expected_peak_kc": 727
+    },
+    "2_1": {
+      "desc": "2D_fresnel_chirp_plus_impulse_tone",
+      "expected_peak_kr": 769,
+      "expected_peak_kc": 911
+    }
+  }
+}

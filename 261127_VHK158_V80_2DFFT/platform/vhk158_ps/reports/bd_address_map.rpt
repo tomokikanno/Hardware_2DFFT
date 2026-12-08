@@ -1,0 +1,224 @@
+VHK158 Block Design Address Map Report
+======================================
+
+Address Space: /axi_noc_0/HBM00_AXI
+  /axi_noc_0/HBM00_AXI/HBM0_PC0                           offset=                     range=0x40000000
+  /axi_noc_0/HBM00_AXI/HBM0_PC1                           offset=                     range=0x40000000
+
+Address Space: /axi_noc_0/HBM01_AXI
+  /axi_noc_0/HBM01_AXI/HBM1_PC0                           offset=                     range=0x40000000
+  /axi_noc_0/HBM01_AXI/HBM1_PC1                           offset=                     range=0x40000000
+
+Address Space: /axi_noc_0/HBM02_AXI
+  /axi_noc_0/HBM02_AXI/HBM2_PC0                           offset=                     range=0x40000000
+  /axi_noc_0/HBM02_AXI/HBM2_PC1                           offset=                     range=0x40000000
+
+Address Space: /axi_noc_0/HBM03_AXI
+  /axi_noc_0/HBM03_AXI/HBM3_PC0                           offset=                     range=0x40000000
+  /axi_noc_0/HBM03_AXI/HBM3_PC1                           offset=                     range=0x40000000
+
+Address Space: /axi_noc_0/HBM04_AXI
+  /axi_noc_0/HBM04_AXI/HBM4_PC0                           offset=                     range=0x40000000
+  /axi_noc_0/HBM04_AXI/HBM4_PC1                           offset=                     range=0x40000000
+
+Address Space: /axi_noc_0/HBM05_AXI
+  /axi_noc_0/HBM05_AXI/HBM5_PC0                           offset=                     range=0x40000000
+  /axi_noc_0/HBM05_AXI/HBM5_PC1                           offset=                     range=0x40000000
+
+Address Space: /axi_noc_0/S00_AXI
+  /axi_noc_0/S00_AXI/HBM0_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S00_AXI/HBM0_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S00_AXI/HBM1_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S00_AXI/HBM1_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S00_AXI/HBM2_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S00_AXI/HBM2_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S00_AXI/HBM3_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S00_AXI/HBM3_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S00_AXI/HBM4_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S00_AXI/HBM4_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S00_AXI/HBM5_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S00_AXI/HBM5_PC1                             offset=                     range=0x40000000
+
+Address Space: /axi_noc_0/S01_AXI
+  /axi_noc_0/S01_AXI/HBM0_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S01_AXI/HBM0_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S01_AXI/HBM1_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S01_AXI/HBM1_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S01_AXI/HBM2_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S01_AXI/HBM2_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S01_AXI/HBM3_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S01_AXI/HBM3_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S01_AXI/HBM4_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S01_AXI/HBM4_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S01_AXI/HBM5_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S01_AXI/HBM5_PC1                             offset=                     range=0x40000000
+
+Address Space: /axi_noc_0/S02_AXI
+  /axi_noc_0/S02_AXI/HBM0_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S02_AXI/HBM0_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S02_AXI/HBM1_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S02_AXI/HBM1_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S02_AXI/HBM2_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S02_AXI/HBM2_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S02_AXI/HBM3_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S02_AXI/HBM3_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S02_AXI/HBM4_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S02_AXI/HBM4_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S02_AXI/HBM5_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S02_AXI/HBM5_PC1                             offset=                     range=0x40000000
+
+Address Space: /axi_noc_0/S03_AXI
+  /axi_noc_0/S03_AXI/HBM0_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S03_AXI/HBM0_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S03_AXI/HBM1_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S03_AXI/HBM1_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S03_AXI/HBM2_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S03_AXI/HBM2_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S03_AXI/HBM3_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S03_AXI/HBM3_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S03_AXI/HBM4_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S03_AXI/HBM4_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S03_AXI/HBM5_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S03_AXI/HBM5_PC1                             offset=                     range=0x40000000
+
+Address Space: /axi_noc_0/S04_AXI
+  /axi_noc_0/S04_AXI/HBM0_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S04_AXI/HBM0_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S04_AXI/HBM1_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S04_AXI/HBM1_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S04_AXI/HBM2_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S04_AXI/HBM2_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S04_AXI/HBM3_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S04_AXI/HBM3_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S04_AXI/HBM4_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S04_AXI/HBM4_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S04_AXI/HBM5_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S04_AXI/HBM5_PC1                             offset=                     range=0x40000000
+
+Address Space: /axi_noc_0/S05_AXI
+  /axi_noc_0/S05_AXI/HBM0_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S05_AXI/HBM0_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S05_AXI/HBM1_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S05_AXI/HBM1_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S05_AXI/HBM2_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S05_AXI/HBM2_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S05_AXI/HBM3_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S05_AXI/HBM3_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S05_AXI/HBM4_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S05_AXI/HBM4_PC1                             offset=                     range=0x40000000
+  /axi_noc_0/S05_AXI/HBM5_PC0                             offset=                     range=0x40000000
+  /axi_noc_0/S05_AXI/HBM5_PC1                             offset=                     range=0x40000000
+
+Address Space: /cips_0/FPD_CCI_NOC_0
+  /cips_0/FPD_CCI_NOC_0/SEG_axi_noc_0_HBM0_PC0            offset=0x0000004000000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_0/SEG_axi_noc_0_HBM0_PC1            offset=0x0000004040000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_0/SEG_axi_noc_0_HBM1_PC0            offset=0x0000004080000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_0/SEG_axi_noc_0_HBM1_PC1            offset=0x00000040C0000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_0/SEG_axi_noc_0_HBM2_PC0            offset=0x0000004100000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_0/SEG_axi_noc_0_HBM2_PC1            offset=0x0000004140000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_0/SEG_axi_noc_0_HBM3_PC0            offset=0x0000004180000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_0/SEG_axi_noc_0_HBM3_PC1            offset=0x00000041C0000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_0/SEG_axi_noc_0_HBM4_PC0            offset=0x0000004200000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_0/SEG_axi_noc_0_HBM4_PC1            offset=0x0000004240000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_0/SEG_axi_noc_0_HBM5_PC0            offset=0x0000004280000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_0/SEG_axi_noc_0_HBM5_PC1            offset=0x00000042C0000000   range=0x0000000040000000
+
+Address Space: /cips_0/FPD_CCI_NOC_1
+  /cips_0/FPD_CCI_NOC_1/SEG_axi_noc_0_HBM0_PC0            offset=0x0000004000000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_1/SEG_axi_noc_0_HBM0_PC1            offset=0x0000004040000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_1/SEG_axi_noc_0_HBM1_PC0            offset=0x0000004080000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_1/SEG_axi_noc_0_HBM1_PC1            offset=0x00000040C0000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_1/SEG_axi_noc_0_HBM2_PC0            offset=0x0000004100000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_1/SEG_axi_noc_0_HBM2_PC1            offset=0x0000004140000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_1/SEG_axi_noc_0_HBM3_PC0            offset=0x0000004180000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_1/SEG_axi_noc_0_HBM3_PC1            offset=0x00000041C0000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_1/SEG_axi_noc_0_HBM4_PC0            offset=0x0000004200000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_1/SEG_axi_noc_0_HBM4_PC1            offset=0x0000004240000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_1/SEG_axi_noc_0_HBM5_PC0            offset=0x0000004280000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_1/SEG_axi_noc_0_HBM5_PC1            offset=0x00000042C0000000   range=0x0000000040000000
+
+Address Space: /cips_0/FPD_CCI_NOC_2
+  /cips_0/FPD_CCI_NOC_2/SEG_axi_noc_0_HBM0_PC0            offset=0x0000004000000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_2/SEG_axi_noc_0_HBM0_PC1            offset=0x0000004040000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_2/SEG_axi_noc_0_HBM1_PC0            offset=0x0000004080000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_2/SEG_axi_noc_0_HBM1_PC1            offset=0x00000040C0000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_2/SEG_axi_noc_0_HBM2_PC0            offset=0x0000004100000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_2/SEG_axi_noc_0_HBM2_PC1            offset=0x0000004140000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_2/SEG_axi_noc_0_HBM3_PC0            offset=0x0000004180000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_2/SEG_axi_noc_0_HBM3_PC1            offset=0x00000041C0000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_2/SEG_axi_noc_0_HBM4_PC0            offset=0x0000004200000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_2/SEG_axi_noc_0_HBM4_PC1            offset=0x0000004240000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_2/SEG_axi_noc_0_HBM5_PC0            offset=0x0000004280000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_2/SEG_axi_noc_0_HBM5_PC1            offset=0x00000042C0000000   range=0x0000000040000000
+
+Address Space: /cips_0/FPD_CCI_NOC_3
+  /cips_0/FPD_CCI_NOC_3/SEG_axi_noc_0_HBM0_PC0            offset=0x0000004000000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_3/SEG_axi_noc_0_HBM0_PC1            offset=0x0000004040000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_3/SEG_axi_noc_0_HBM1_PC0            offset=0x0000004080000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_3/SEG_axi_noc_0_HBM1_PC1            offset=0x00000040C0000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_3/SEG_axi_noc_0_HBM2_PC0            offset=0x0000004100000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_3/SEG_axi_noc_0_HBM2_PC1            offset=0x0000004140000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_3/SEG_axi_noc_0_HBM3_PC0            offset=0x0000004180000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_3/SEG_axi_noc_0_HBM3_PC1            offset=0x00000041C0000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_3/SEG_axi_noc_0_HBM4_PC0            offset=0x0000004200000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_3/SEG_axi_noc_0_HBM4_PC1            offset=0x0000004240000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_3/SEG_axi_noc_0_HBM5_PC0            offset=0x0000004280000000   range=0x0000000040000000
+  /cips_0/FPD_CCI_NOC_3/SEG_axi_noc_0_HBM5_PC1            offset=0x00000042C0000000   range=0x0000000040000000
+
+Address Space: /cips_0/LPD_AXI_NOC_0
+  /cips_0/LPD_AXI_NOC_0/SEG_axi_noc_0_HBM0_PC0            offset=0x0000004000000000   range=0x0000000040000000
+  /cips_0/LPD_AXI_NOC_0/SEG_axi_noc_0_HBM0_PC1            offset=0x0000004040000000   range=0x0000000040000000
+  /cips_0/LPD_AXI_NOC_0/SEG_axi_noc_0_HBM1_PC0            offset=0x0000004080000000   range=0x0000000040000000
+  /cips_0/LPD_AXI_NOC_0/SEG_axi_noc_0_HBM1_PC1            offset=0x00000040C0000000   range=0x0000000040000000
+  /cips_0/LPD_AXI_NOC_0/SEG_axi_noc_0_HBM2_PC0            offset=0x0000004100000000   range=0x0000000040000000
+  /cips_0/LPD_AXI_NOC_0/SEG_axi_noc_0_HBM2_PC1            offset=0x0000004140000000   range=0x0000000040000000
+  /cips_0/LPD_AXI_NOC_0/SEG_axi_noc_0_HBM3_PC0            offset=0x0000004180000000   range=0x0000000040000000
+  /cips_0/LPD_AXI_NOC_0/SEG_axi_noc_0_HBM3_PC1            offset=0x00000041C0000000   range=0x0000000040000000
+  /cips_0/LPD_AXI_NOC_0/SEG_axi_noc_0_HBM4_PC0            offset=0x0000004200000000   range=0x0000000040000000
+  /cips_0/LPD_AXI_NOC_0/SEG_axi_noc_0_HBM4_PC1            offset=0x0000004240000000   range=0x0000000040000000
+  /cips_0/LPD_AXI_NOC_0/SEG_axi_noc_0_HBM5_PC0            offset=0x0000004280000000   range=0x0000000040000000
+  /cips_0/LPD_AXI_NOC_0/SEG_axi_noc_0_HBM5_PC1            offset=0x00000042C0000000   range=0x0000000040000000
+
+Address Space: /cips_0/M_AXI_FPD
+  /cips_0/M_AXI_FPD/SEG_hbm_bench_0_reg0                  offset=0x000A4000000        range=0x00000010000
+
+Address Space: /cips_0/PMC_NOC_AXI_0
+  /cips_0/PMC_NOC_AXI_0/SEG_axi_noc_0_HBM0_PC0            offset=0x0000004000000000   range=0x0000000040000000
+  /cips_0/PMC_NOC_AXI_0/SEG_axi_noc_0_HBM0_PC1            offset=0x0000004040000000   range=0x0000000040000000
+  /cips_0/PMC_NOC_AXI_0/SEG_axi_noc_0_HBM1_PC0            offset=0x0000004080000000   range=0x0000000040000000
+  /cips_0/PMC_NOC_AXI_0/SEG_axi_noc_0_HBM1_PC1            offset=0x00000040C0000000   range=0x0000000040000000
+  /cips_0/PMC_NOC_AXI_0/SEG_axi_noc_0_HBM2_PC0            offset=0x0000004100000000   range=0x0000000040000000
+  /cips_0/PMC_NOC_AXI_0/SEG_axi_noc_0_HBM2_PC1            offset=0x0000004140000000   range=0x0000000040000000
+  /cips_0/PMC_NOC_AXI_0/SEG_axi_noc_0_HBM3_PC0            offset=0x0000004180000000   range=0x0000000040000000
+  /cips_0/PMC_NOC_AXI_0/SEG_axi_noc_0_HBM3_PC1            offset=0x00000041C0000000   range=0x0000000040000000
+  /cips_0/PMC_NOC_AXI_0/SEG_axi_noc_0_HBM4_PC0            offset=0x0000004200000000   range=0x0000000040000000
+  /cips_0/PMC_NOC_AXI_0/SEG_axi_noc_0_HBM4_PC1            offset=0x0000004240000000   range=0x0000000040000000
+  /cips_0/PMC_NOC_AXI_0/SEG_axi_noc_0_HBM5_PC0            offset=0x0000004280000000   range=0x0000000040000000
+  /cips_0/PMC_NOC_AXI_0/SEG_axi_noc_0_HBM5_PC1            offset=0x00000042C0000000   range=0x0000000040000000
+
+Address Space: /hbm_bench_0/m0_axi
+  /hbm_bench_0/m0_axi/SEG_axi_noc_0_HBM0_PC0              offset=0x0000004000000000   range=0x0000000040000000
+  /hbm_bench_0/m0_axi/SEG_axi_noc_0_HBM0_PC1              offset=0x0000004040000000   range=0x0000000040000000
+
+Address Space: /hbm_bench_0/m1_axi
+  /hbm_bench_0/m1_axi/SEG_axi_noc_0_HBM1_PC0              offset=0x0000004080000000   range=0x0000000040000000
+  /hbm_bench_0/m1_axi/SEG_axi_noc_0_HBM1_PC1              offset=0x00000040C0000000   range=0x0000000040000000
+
+Address Space: /hbm_bench_0/m2_axi
+  /hbm_bench_0/m2_axi/SEG_axi_noc_0_HBM2_PC0              offset=0x0000004100000000   range=0x0000000040000000
+  /hbm_bench_0/m2_axi/SEG_axi_noc_0_HBM2_PC1              offset=0x0000004140000000   range=0x0000000040000000
+
+Address Space: /hbm_bench_0/m3_axi
+  /hbm_bench_0/m3_axi/SEG_axi_noc_0_HBM3_PC0              offset=0x0000004180000000   range=0x0000000040000000
+  /hbm_bench_0/m3_axi/SEG_axi_noc_0_HBM3_PC1              offset=0x00000041C0000000   range=0x0000000040000000
+
+Address Space: /hbm_bench_0/m4_axi
+  /hbm_bench_0/m4_axi/SEG_axi_noc_0_HBM4_PC0              offset=0x0000004200000000   range=0x0000000040000000
+  /hbm_bench_0/m4_axi/SEG_axi_noc_0_HBM4_PC1              offset=0x0000004240000000   range=0x0000000040000000
+
+Address Space: /hbm_bench_0/m5_axi
+  /hbm_bench_0/m5_axi/SEG_axi_noc_0_HBM5_PC0              offset=0x0000004280000000   range=0x0000000040000000
+  /hbm_bench_0/m5_axi/SEG_axi_noc_0_HBM5_PC1              offset=0x00000042C0000000   range=0x0000000040000000
+
+Address Space: /hbm_bench_0/s_axi_ctrl
+  /hbm_bench_0/s_axi_ctrl/reg0                            offset=                     range=0x00010000

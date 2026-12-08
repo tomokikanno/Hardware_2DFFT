@@ -1,0 +1,62 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Fri Nov 27 16:04:10 2026
+# Process ID         : 685459
+# Current directory  : /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_1lane
+# Command line       : xsim -log test2_1lane.log -mode tcl -source {xsim.dir/sim_fft2d_1lane/xsim_script.tcl}
+# Log file           : /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_1lane/test2_1lane.log
+# Journal file       : /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_1lane/xsim.jou
+# Running On         : JPC20661538
+# Platform           : Rocky
+# Operating System   : Rocky Linux release 8.10 (Green Obsidian)
+# Processor Detail   : AMD Ryzen 7 H 255 w/ Radeon 780M Graphics
+# CPU Frequency      : 400.000 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 63873 MB
+# Swap memory        : 68719 MB
+# Total Virtual      : 132593 MB
+# Available Virtual  : 108946 MB
+#-----------------------------------------------------------
+source xsim.dir/sim_fft2d_1lane/xsim_script.tcl
+# xsim {sim_fft2d_1lane} -testplusarg VEC_DIR=/mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_1lane/vecs -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+[TB_FFT2D] Started NUM_LANES=1, NUM_FRAMES=2, SCALE_SCH=0x15a
+[TB_FFT2D] Lane 0 loading /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_1lane/vecs/in_lane0_frame0.hex at 144000...
+[TB_FFT2D] Lane 0 loaded /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_1lane/vecs/in_lane0_frame0.hex, feeding samples...
+[TB_FFT2D] Lane 0 reached idx=0 at 146000
+[TB_FFT2D] Lane 0 reached idx=1024 at 2706000
+[TB_FFT2D] Lane 0 reached idx=32768 at 82066000
+[TB_FFT2D] Lane 0 reached idx=262144 at 655506000
+[TB_FFT2D] Lane 0 fed input frame 1 / 2 at 2621584000
+[TB_FFT2D] Lane 0 loading /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_1lane/vecs/in_lane0_frame1.hex at 2621584000...
+[TB_FFT2D] Lane 0 loaded /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_1lane/vecs/in_lane0_frame1.hex, feeding samples...
+[TB_FFT2D] Lane 0 reached idx=0 at 2621586000
+[TB_FFT2D] Lane 0 reached idx=1024 at 2624146000
+[TB_FFT2D] Lane 0 reached idx=32768 at 2703506000
+[TB_FFT2D] Lane 0 reached idx=262144 at 3276946000
+[TB_FFT2D] Lane 0 fed input frame 2 / 2 at 5243024000
+[TB_FFT2D] Lane 0 captured output frame 1 / 2 -> /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_1lane/vecs/out_lane0_frame0.hex at 5377276000
+[TB_FFT2D] Lane 0 captured output frame 2 / 2 -> /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_1lane/vecs/out_lane0_frame1.hex at 7998716000
+==================================================================
+[TB_FFT2D] TELEMETRY SUMMARY (NUM_LANES=1, NUM_FRAMES=2):
+  CSR STATUS            : 0x04000102 (done=1, busy=0)
+  CSR TOTAL_CYCLES      : 3199430
+  CSR STEADY_FRAME_CYCS : 1048576 (target = 1048576 = 381.47 fps @ 400 MHz)
+  CSR WR_FRAMES_DONE    : 2
+  CSR RD_FRAMES_DONE    : 2
+  CSR WR_FIFO_MAX_BEATS : 128 / 512 (1.00 tiles)
+  CSR RD_FIFO_MIN_BEATS : 0 / 512 (0.00 tiles)
+  CSR AXI_WR_STALL_CYCS : 2048
+  CSR AXI_RD_STALL_CYCS : 2048
+==================================================================
+[TB_FFT2D] RTL SIMULATION COMPLETE (STEADY_FRAME_CYCS == 1,048,576 VERIFIED)!
+$finish called at time : 7998856250 ps : File "/mnt/work/shuto/VHK158/tb/core/tb_fft2d_hbm_subsystem.sv" Line 336
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:24 . Memory (MB): peak = 1650.195 ; gain = 0.000 ; free physical = 30963 ; free virtual = 103325
+exit
+INFO: xsimkernel Simulation Memory Usage: 659520 KB (Peak: 659520 KB), Simulation CPU Usage: 24370 ms
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 16:04:36 2026...

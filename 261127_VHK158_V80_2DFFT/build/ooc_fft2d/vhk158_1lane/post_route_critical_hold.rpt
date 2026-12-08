@@ -1,0 +1,268 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Fri Nov 27 17:45:54 2026
+| Host              : JPC20661538 running 64-bit Rocky Linux release 8.10 (Green Obsidian)
+| Command           : report_timing -hold -max_paths 5 -file /mnt/work/shuto/VHK158/build/ooc_fft2d/vhk158_1lane/post_route_critical_hold.rpt
+| Design            : fft2d_hbm_subsystem
+| Device            : xcvh1582-vsva3697
+| Speed File        : -2MP  PRODUCTION 2.04 2024-08-06
+| Design State      : Physopt postRoute
+| Temperature Grade : E
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (VIOLATED) :        -0.008ns  (arrival time - required time)
+  Source:                 fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell DSP_PREADD_DATA58 clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Destination:            fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell DSP_M_DATA58 clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Path Group:             aclk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (aclk rise@0.000ns - aclk rise@0.000ns)
+  Data Path Delay:        0.140ns  (logic 0.138ns (98.571%)  route 0.002ns (1.429%))
+  Logic Levels:           1  (DSP_CPLX_STAGE1=1)
+  Clock Path Skew:        0.085ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.116ns
+    Source Clock Delay      (SCD):    1.709ns
+    Clock Pessimism Removal (CPR):    0.321ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=15910, unset)        1.667     1.667    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X15Y52           DSP_SRCMX_OPTINV (Prop_SRCMXINV_DSP58_CLK_IN_CLK)
+                                                      0.042     1.709 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=6, routed)           0.000     1.709    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X15Y52           DSP_PREADD_DATA58                            r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+    DSP_X15Y52           DSP_PREADD_DATA58 (Prop_DSP_PREADD_DATA_DSP58_CLK_AD_DATA_CPLX[9])
+                                                      0.050     1.759 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.001     1.760    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP58_CPLX_X7Y52     DSP_CPLX_STAGE1 (Prop_DSP_CPLX_STAGE1_DSP58_CPLX_AD_DATA_CPLX_DSPR[9]_V_CPLX[10])
+                                                      0.088     1.848 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.001     1.849    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_M_DATA58                                 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=15910, unset)        2.061     2.061    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_SRCMX_OPTINV (Prop_SRCMXINV_DSP58_CLK_IN_CLK)
+                                                      0.055     2.116 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=6, routed)           0.000     2.116    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_M_DATA58                                 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         clock pessimism             -0.321     1.795    
+    DSP_X14Y52           DSP_M_DATA58 (Hold_DSP_M_DATA_DSP58_CLK_V_CPLX[10])
+                                                      0.063     1.858    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                         -1.858    
+                         arrival time                           1.849    
+  -------------------------------------------------------------------
+                         slack                                 -0.008    
+
+Slack (VIOLATED) :        -0.008ns  (arrival time - required time)
+  Source:                 fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell DSP_PREADD_DATA58 clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Destination:            fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell DSP_M_DATA58 clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Path Group:             aclk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (aclk rise@0.000ns - aclk rise@0.000ns)
+  Data Path Delay:        0.140ns  (logic 0.138ns (98.571%)  route 0.002ns (1.429%))
+  Logic Levels:           1  (DSP_CPLX_STAGE1=1)
+  Clock Path Skew:        0.085ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.116ns
+    Source Clock Delay      (SCD):    1.709ns
+    Clock Pessimism Removal (CPR):    0.321ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=15910, unset)        1.667     1.667    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X15Y52           DSP_SRCMX_OPTINV (Prop_SRCMXINV_DSP58_CLK_IN_CLK)
+                                                      0.042     1.709 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=6, routed)           0.000     1.709    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X15Y52           DSP_PREADD_DATA58                            r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+    DSP_X15Y52           DSP_PREADD_DATA58 (Prop_DSP_PREADD_DATA_DSP58_CLK_AD_DATA_CPLX[9])
+                                                      0.050     1.759 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.001     1.760    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP58_CPLX_X7Y52     DSP_CPLX_STAGE1 (Prop_DSP_CPLX_STAGE1_DSP58_CPLX_AD_DATA_CPLX_DSPR[9]_V_CPLX[11])
+                                                      0.088     1.848 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.001     1.849    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_M_DATA58                                 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=15910, unset)        2.061     2.061    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_SRCMX_OPTINV (Prop_SRCMXINV_DSP58_CLK_IN_CLK)
+                                                      0.055     2.116 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=6, routed)           0.000     2.116    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_M_DATA58                                 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         clock pessimism             -0.321     1.795    
+    DSP_X14Y52           DSP_M_DATA58 (Hold_DSP_M_DATA_DSP58_CLK_V_CPLX[11])
+                                                      0.063     1.858    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                         -1.858    
+                         arrival time                           1.849    
+  -------------------------------------------------------------------
+                         slack                                 -0.008    
+
+Slack (VIOLATED) :        -0.008ns  (arrival time - required time)
+  Source:                 fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell DSP_PREADD_DATA58 clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Destination:            fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell DSP_M_DATA58 clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Path Group:             aclk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (aclk rise@0.000ns - aclk rise@0.000ns)
+  Data Path Delay:        0.140ns  (logic 0.138ns (98.571%)  route 0.002ns (1.429%))
+  Logic Levels:           1  (DSP_CPLX_STAGE1=1)
+  Clock Path Skew:        0.085ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.116ns
+    Source Clock Delay      (SCD):    1.709ns
+    Clock Pessimism Removal (CPR):    0.321ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=15910, unset)        1.667     1.667    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X15Y52           DSP_SRCMX_OPTINV (Prop_SRCMXINV_DSP58_CLK_IN_CLK)
+                                                      0.042     1.709 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=6, routed)           0.000     1.709    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X15Y52           DSP_PREADD_DATA58                            r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+    DSP_X15Y52           DSP_PREADD_DATA58 (Prop_DSP_PREADD_DATA_DSP58_CLK_AD_DATA_CPLX[9])
+                                                      0.050     1.759 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.001     1.760    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP58_CPLX_X7Y52     DSP_CPLX_STAGE1 (Prop_DSP_CPLX_STAGE1_DSP58_CPLX_AD_DATA_CPLX_DSPR[9]_V_CPLX[12])
+                                                      0.088     1.848 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.001     1.849    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_M_DATA58                                 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=15910, unset)        2.061     2.061    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_SRCMX_OPTINV (Prop_SRCMXINV_DSP58_CLK_IN_CLK)
+                                                      0.055     2.116 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=6, routed)           0.000     2.116    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_M_DATA58                                 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         clock pessimism             -0.321     1.795    
+    DSP_X14Y52           DSP_M_DATA58 (Hold_DSP_M_DATA_DSP58_CLK_V_CPLX[12])
+                                                      0.063     1.858    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                         -1.858    
+                         arrival time                           1.849    
+  -------------------------------------------------------------------
+                         slack                                 -0.008    
+
+Slack (VIOLATED) :        -0.008ns  (arrival time - required time)
+  Source:                 fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell DSP_PREADD_DATA58 clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Destination:            fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell DSP_M_DATA58 clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Path Group:             aclk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (aclk rise@0.000ns - aclk rise@0.000ns)
+  Data Path Delay:        0.140ns  (logic 0.138ns (98.571%)  route 0.002ns (1.429%))
+  Logic Levels:           1  (DSP_CPLX_STAGE1=1)
+  Clock Path Skew:        0.085ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.116ns
+    Source Clock Delay      (SCD):    1.709ns
+    Clock Pessimism Removal (CPR):    0.321ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=15910, unset)        1.667     1.667    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X15Y52           DSP_SRCMX_OPTINV (Prop_SRCMXINV_DSP58_CLK_IN_CLK)
+                                                      0.042     1.709 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=6, routed)           0.000     1.709    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X15Y52           DSP_PREADD_DATA58                            r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+    DSP_X15Y52           DSP_PREADD_DATA58 (Prop_DSP_PREADD_DATA_DSP58_CLK_AD_DATA_CPLX[9])
+                                                      0.050     1.759 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.001     1.760    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP58_CPLX_X7Y52     DSP_CPLX_STAGE1 (Prop_DSP_CPLX_STAGE1_DSP58_CPLX_AD_DATA_CPLX_DSPR[9]_V_CPLX[13])
+                                                      0.088     1.848 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.001     1.849    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_M_DATA58                                 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=15910, unset)        2.061     2.061    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_SRCMX_OPTINV (Prop_SRCMXINV_DSP58_CLK_IN_CLK)
+                                                      0.055     2.116 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=6, routed)           0.000     2.116    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_M_DATA58                                 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         clock pessimism             -0.321     1.795    
+    DSP_X14Y52           DSP_M_DATA58 (Hold_DSP_M_DATA_DSP58_CLK_V_CPLX[13])
+                                                      0.063     1.858    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                         -1.858    
+                         arrival time                           1.849    
+  -------------------------------------------------------------------
+                         slack                                 -0.008    
+
+Slack (VIOLATED) :        -0.008ns  (arrival time - required time)
+  Source:                 fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell DSP_PREADD_DATA58 clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Destination:            fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell DSP_M_DATA58 clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Path Group:             aclk
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (aclk rise@0.000ns - aclk rise@0.000ns)
+  Data Path Delay:        0.140ns  (logic 0.138ns (98.571%)  route 0.002ns (1.429%))
+  Logic Levels:           1  (DSP_CPLX_STAGE1=1)
+  Clock Path Skew:        0.085ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.116ns
+    Source Clock Delay      (SCD):    1.709ns
+    Clock Pessimism Removal (CPR):    0.321ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=15910, unset)        1.667     1.667    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X15Y52           DSP_SRCMX_OPTINV (Prop_SRCMXINV_DSP58_CLK_IN_CLK)
+                                                      0.042     1.709 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=6, routed)           0.000     1.709    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X15Y52           DSP_PREADD_DATA58                            r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+    DSP_X15Y52           DSP_PREADD_DATA58 (Prop_DSP_PREADD_DATA_DSP58_CLK_AD_DATA_CPLX[9])
+                                                      0.050     1.759 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=1, routed)           0.001     1.760    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP58_CPLX_X7Y52     DSP_CPLX_STAGE1 (Prop_DSP_CPLX_STAGE1_DSP58_CPLX_AD_DATA_CPLX_DSPR[9]_V_CPLX[14])
+                                                      0.088     1.848 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=2, routed)           0.001     1.849    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_M_DATA58                                 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=15910, unset)        2.061     2.061    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_SRCMX_OPTINV (Prop_SRCMXINV_DSP58_CLK_IN_CLK)
+                                                      0.055     2.116 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         net (fo=6, routed)           0.000     2.116    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    DSP_X14Y52           DSP_M_DATA58                                 r  fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         clock pessimism             -0.321     1.795    
+    DSP_X14Y52           DSP_M_DATA58 (Hold_DSP_M_DATA_DSP58_CLK_V_CPLX[14])
+                                                      0.063     1.858    fft2d_hbm_subsystem/fft2d_lane/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                         -1.858    
+                         arrival time                           1.849    
+  -------------------------------------------------------------------
+                         slack                                 -0.008    
+
+
+
+

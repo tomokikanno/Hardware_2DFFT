@@ -1,0 +1,78 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Fri Nov 27 16:04:11 2026
+# Process ID         : 685772
+# Current directory  : /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane
+# Command line       : xsim -log test2_3lane.log -mode tcl -source {xsim.dir/sim_fft2d_3lane/xsim_script.tcl}
+# Log file           : /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/test2_3lane.log
+# Journal file       : /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/xsim.jou
+# Running On         : JPC20661538
+# Platform           : Rocky
+# Operating System   : Rocky Linux release 8.10 (Green Obsidian)
+# Processor Detail   : AMD Ryzen 7 H 255 w/ Radeon 780M Graphics
+# CPU Frequency      : 4328.413 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 63873 MB
+# Swap memory        : 68719 MB
+# Total Virtual      : 132593 MB
+# Available Virtual  : 108812 MB
+#-----------------------------------------------------------
+source xsim.dir/sim_fft2d_3lane/xsim_script.tcl
+# xsim {sim_fft2d_3lane} -testplusarg VEC_DIR=/mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+[TB_FFT2D] Started NUM_LANES=3, NUM_FRAMES=2, SCALE_SCH=0x15a
+[TB_FFT2D] Lane 0 loading /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/in_lane0_frame0.hex at 144000...
+[TB_FFT2D] Lane 0 loaded /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/in_lane0_frame0.hex, feeding samples...
+[TB_FFT2D] Lane 1 loading /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/in_lane1_frame0.hex at 144000...
+[TB_FFT2D] Lane 1 loaded /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/in_lane1_frame0.hex, feeding samples...
+[TB_FFT2D] Lane 2 loading /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/in_lane2_frame0.hex at 144000...
+[TB_FFT2D] Lane 2 loaded /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/in_lane2_frame0.hex, feeding samples...
+[TB_FFT2D] Lane 0 reached idx=0 at 146000
+[TB_FFT2D] Lane 0 reached idx=1024 at 2706000
+[TB_FFT2D] Lane 0 reached idx=32768 at 82066000
+[TB_FFT2D] Lane 0 reached idx=262144 at 655506000
+[TB_FFT2D] Lane 0 fed input frame 1 / 2 at 2621584000
+[TB_FFT2D] Lane 0 loading /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/in_lane0_frame1.hex at 2621584000...
+[TB_FFT2D] Lane 0 loaded /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/in_lane0_frame1.hex, feeding samples...
+[TB_FFT2D] Lane 1 fed input frame 1 / 2 at 2621584000
+[TB_FFT2D] Lane 1 loading /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/in_lane1_frame1.hex at 2621584000...
+[TB_FFT2D] Lane 1 loaded /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/in_lane1_frame1.hex, feeding samples...
+[TB_FFT2D] Lane 2 fed input frame 1 / 2 at 2621584000
+[TB_FFT2D] Lane 2 loading /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/in_lane2_frame1.hex at 2621584000...
+[TB_FFT2D] Lane 2 loaded /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/in_lane2_frame1.hex, feeding samples...
+[TB_FFT2D] Lane 0 reached idx=0 at 2621586000
+[TB_FFT2D] Lane 0 reached idx=1024 at 2624146000
+[TB_FFT2D] Lane 0 reached idx=32768 at 2703506000
+[TB_FFT2D] Lane 0 reached idx=262144 at 3276946000
+[TB_FFT2D] Lane 0 fed input frame 2 / 2 at 5243024000
+[TB_FFT2D] Lane 1 fed input frame 2 / 2 at 5243024000
+[TB_FFT2D] Lane 2 fed input frame 2 / 2 at 5243024000
+[TB_FFT2D] Lane 0 captured output frame 1 / 2 -> /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/out_lane0_frame0.hex at 5377276000
+[TB_FFT2D] Lane 1 captured output frame 1 / 2 -> /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/out_lane1_frame0.hex at 5378566000
+[TB_FFT2D] Lane 2 captured output frame 1 / 2 -> /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/out_lane2_frame0.hex at 5379856000
+[TB_FFT2D] Lane 0 captured output frame 2 / 2 -> /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/out_lane0_frame1.hex at 7998716000
+[TB_FFT2D] Lane 1 captured output frame 2 / 2 -> /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/out_lane1_frame1.hex at 8000006000
+[TB_FFT2D] Lane 2 captured output frame 2 / 2 -> /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_test2_3lane/vecs/out_lane2_frame1.hex at 8001296000
+==================================================================
+[TB_FFT2D] TELEMETRY SUMMARY (NUM_LANES=3, NUM_FRAMES=2):
+  CSR STATUS            : 0x04000302 (done=1, busy=0)
+  CSR TOTAL_CYCLES      : 3200462
+  CSR STEADY_FRAME_CYCS : 1048576 (target = 1048576 = 381.47 fps @ 400 MHz)
+  CSR WR_FRAMES_DONE    : 2
+  CSR RD_FRAMES_DONE    : 2
+  CSR WR_FIFO_MAX_BEATS : 160 / 512 (1.25 tiles)
+  CSR RD_FIFO_MIN_BEATS : 0 / 512 (0.00 tiles)
+  CSR AXI_WR_STALL_CYCS : 532980
+  CSR AXI_RD_STALL_CYCS : 6144
+==================================================================
+[TB_FFT2D] RTL SIMULATION COMPLETE (STEADY_FRAME_CYCS == 1,048,576 VERIFIED)!
+$finish called at time : 8001436250 ps : File "/mnt/work/shuto/VHK158/tb/core/tb_fft2d_hbm_subsystem.sv" Line 336
+run: Time (s): cpu = 00:00:00.01 ; elapsed = 00:01:07 . Memory (MB): peak = 1650.195 ; gain = 0.000 ; free physical = 31182 ; free virtual = 103600
+exit
+INFO: xsimkernel Simulation Memory Usage: 916260 KB (Peak: 916260 KB), Simulation CPU Usage: 68010 ms
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 16:05:21 2026...

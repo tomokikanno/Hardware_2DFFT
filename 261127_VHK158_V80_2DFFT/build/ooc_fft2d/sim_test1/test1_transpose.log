@@ -1,0 +1,40 @@
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Fri Nov 27 14:36:56 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/sim_transpose_1024/xsim_script.tcl
+# xsim {sim_transpose_1024} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+[TB_TRANSPOSE] Started 3 consecutive 1024x1024 frames (XOR swizzle=1, random AXI stalls + 2000-clk HBM refresh stall)...
+[TB_TRANSPOSE] Fed input frame 1 / 3 at time 2621584000
+[TB_TRANSPOSE] Fed input frame 2 / 3 at time 5243024000
+[TB_TRANSPOSE] Verified output frame 1 / 3 (checked=1048576, errors=0) at 5366451000
+[TB_TRANSPOSE] Fed input frame 3 / 3 at time 7864464000
+[TB_TRANSPOSE] Verified output frame 2 / 3 (checked=2097152, errors=0) at 7987891000
+[TB_TRANSPOSE] Verified output frame 3 / 3 (checked=3145728, errors=0) at 10616161000
+==================================================================
+[TB_TRANSPOSE] SUMMARY (3 x 1024x1024 Frames, XOR Swizzle + 2000-clk Stall):
+  Total samples checked : 3145728
+  Bit-exact mismatches  : 0
+  CSR STATUS            : 0x04000102 (done=1, busy=0)
+  CSR TOTAL_CYCLES      : 4246408
+  CSR STEADY_FRAME_CYCS : 1048576
+  CSR WR_FRAMES_DONE    : 3
+  CSR RD_FRAMES_DONE    : 3
+  CSR WR_FIFO_MAX_BEATS : 332 / 512 (2.59 tiles)
+  CSR RD_FIFO_MIN_BEATS : 0 / 512 (0.00 tiles)
+  CSR AXI_WR_STALL_CYCS : 60478
+  CSR AXI_RD_STALL_CYCS : 3072
+==================================================================
+[TB_TRANSPOSE] PASS: 100% BIT-EXACT ACROSS ALL 3 FRAMES!
+$finish called at time : 10616301250 ps : File "/mnt/work/shuto/VHK158/tb/core/tb_transpose_1024.sv" Line 321
+run: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:31 . Memory (MB): peak = 1650.195 ; gain = 0.000 ; free physical = 6646 ; free virtual = 96354
+exit
+INFO: xsimkernel Simulation Memory Usage: 541184 KB (Peak: 569060 KB), Simulation CPU Usage: 31460 ms
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 14:37:30 2026...

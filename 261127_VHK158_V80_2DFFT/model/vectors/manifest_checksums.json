@@ -1,0 +1,187 @@
+{
+  "axi256_packing": "{sample7[31:0], ..., sample0[31:0]} (256-bit beat, 8 samples/beat, 128 beats=4KiB/tile)",
+  "fft_ip_reference": "AMD LogiCORE FFT xfft_v9_1 (PG109) Pipelined Streaming I/O, Convergent Rounding, Q1.15 Twiddles",
+  "files": {
+    "fft1d_1024_in.hex": {
+      "crc32_hex": "0xF270DC4C",
+      "num_elements": 1024,
+      "sha256": "9f3f66d386c529791df8ac1fae799016ff2d8fbb3fa68ae3a24827d9f08a71d0",
+      "word_bits": 32
+    },
+    "fft1d_1024_out_sch22211.hex": {
+      "crc32_hex": "0xD67EA843",
+      "num_elements": 1024,
+      "sha256": "66a055ad5cf163cd86009b377441254c247394e6eaa7d4175f868c962043ccb0",
+      "word_bits": 32
+    },
+    "fft1d_1024_out_sch22222.hex": {
+      "crc32_hex": "0xD7D8262D",
+      "num_elements": 1024,
+      "sha256": "0708f4b80522c46224299b6378438528518f5bd2ed90144a43a2135e8759f9c4",
+      "word_bits": 32
+    },
+    "fft1d_64_in.hex": {
+      "crc32_hex": "0x40DB752C",
+      "num_elements": 64,
+      "sha256": "b882a3d178e4e922e70764a7368d53c0e44b24772d30dde8c682cf25d8046b54",
+      "word_bits": 32
+    },
+    "fft1d_64_out.hex": {
+      "crc32_hex": "0x323CBECA",
+      "num_elements": 64,
+      "sha256": "1fd8c13f9e468d8fdc094c0e2cbeaf924428e796b29e5f0d0092b491358b3735",
+      "word_bits": 32
+    },
+    "frame1024_hbm_rd_addrs_xor.hex": {
+      "crc32_hex": "0x18D7B3DE",
+      "num_elements": 1024,
+      "sha256": "e4ec6b0dccb7a558a88a0af74699c233c1d1f8ca9b1bb22afb713e99710c66e3",
+      "word_bits": 32
+    },
+    "frame1024_hbm_wr_addrs_baseline.hex": {
+      "crc32_hex": "0xC85E2C38",
+      "num_elements": 1024,
+      "sha256": "b79195e7c11e3d51962bac9984224e72c6fe10b0c3845cc308445bb88418dfd4",
+      "word_bits": 32
+    },
+    "frame1024_hbm_wr_addrs_xor.hex": {
+      "crc32_hex": "0xC8126E3E",
+      "num_elements": 1024,
+      "sha256": "c77d27592c9bbd72eb942218b942a072e5fd023abf52a55b1f3b21a952e56870",
+      "word_bits": 32
+    },
+    "frame1024_in_rowmajor.hex": {
+      "crc32_hex": "0xB94126FE",
+      "num_elements": 1048576,
+      "sha256": "b9f75e1e7a4fd35f35aa5eb9c513880227fdb16b20b40790afe8b6a0251b864f",
+      "word_bits": 32
+    },
+    "frame1024_out_colmajor_sch22211.hex": {
+      "crc32_hex": "0x2AC4AEAC",
+      "num_elements": 1048576,
+      "sha256": "c4bff328f56026094b1702b4e51f3346da121339f4311a2f780d3b1f5ad0fb3b",
+      "word_bits": 32
+    },
+    "frame1024_out_colmajor_sch22222.hex": {
+      "crc32_hex": "0x1303229B",
+      "num_elements": 1048576,
+      "sha256": "3c24ccb533470c7e109308301286262b39a55664b4830b2a5aea0f3f0c0583a5",
+      "word_bits": 32
+    },
+    "frame64_after_row_fft.hex": {
+      "crc32_hex": "0x37284A4C",
+      "num_elements": 4096,
+      "sha256": "a29e671b3b761bff9d3776d265b6d545a3e8630559ae773694121131cafe38f2",
+      "word_bits": 32
+    },
+    "frame64_hbm_rd_addrs_xor.hex": {
+      "crc32_hex": "0x0F964553",
+      "num_elements": 64,
+      "sha256": "01079193322b9d9d6acda02021537a4d2a37eb6ad9d499c9d48e0ffecb500dc1",
+      "word_bits": 32
+    },
+    "frame64_hbm_wr_addrs_xor.hex": {
+      "crc32_hex": "0xFA4E392C",
+      "num_elements": 64,
+      "sha256": "07ae6b0ca74b3a160237830f555ce00c61812418780e255b9ee984938a7dcde0",
+      "word_bits": 32
+    },
+    "frame64_in_rowmajor.hex": {
+      "crc32_hex": "0xFF38E63A",
+      "num_elements": 4096,
+      "sha256": "592c1a89fdaa88616e6e0b5aa583c0d17907e95deec61e2f17997acc5bf11823",
+      "word_bits": 32
+    },
+    "frame64_out_colmajor.hex": {
+      "crc32_hex": "0x43928060",
+      "num_elements": 4096,
+      "sha256": "ca357025143346bc16291071ba0544000068ffdd8c8f9e87cfed7480fc472d5b",
+      "word_bits": 32
+    },
+    "frame64_out_rowmajor.hex": {
+      "crc32_hex": "0xE83E0864",
+      "num_elements": 4096,
+      "sha256": "4a6f989ea7f6380ff5f0f04ac5e8cbe4d1b7d0c8c56adf9a1c109cb18bbf9b1e",
+      "word_bits": 32
+    },
+    "frame64_stage1_uram64.hex": {
+      "crc32_hex": "0xEAE57A63",
+      "num_elements": 2048,
+      "sha256": "6460708ccf7e9df7b95f59580fb70c3e620c273a338179783c711e3cdf693038",
+      "word_bits": 64
+    },
+    "frame64_stage2_axi256_beats.hex": {
+      "crc32_hex": "0x1F3414F2",
+      "num_beats_256b": 512,
+      "num_elements": 4096,
+      "sha256": "5266e3069c1d409524a7a21d209965c632a5dff6d24ccbf2be97b5ec552c22b1",
+      "word_bits": 32
+    },
+    "frame64_transposed_colmajor.hex": {
+      "crc32_hex": "0xD03CD4AC",
+      "num_elements": 4096,
+      "sha256": "784aa3441ad235bc3015c345f25467bea910f14dae531795b31680024fafd4ea",
+      "word_bits": 32
+    },
+    "tile32_00_axi256_beats.hex": {
+      "crc32_hex": "0x186584BE",
+      "num_beats_256b": 128,
+      "num_elements": 1024,
+      "sha256": "a7271d1d7f293939877d2f7f23ec298487866cd0470f65d61c4c4e6bd88b02bc",
+      "word_bits": 32
+    },
+    "tile32_00_in_rowmajor.hex": {
+      "crc32_hex": "0x8B640E57",
+      "num_elements": 1024,
+      "sha256": "06bd5e8ed7bdd1898388092c63463e2a48fdf0aaa4e91cc1381a07f98c3186d1",
+      "word_bits": 32
+    }
+  },
+  "project": "Versal HBM VHK158 / Alveo V80 1024x1024 2D-FFT + HBM2e Tile Transpose",
+  "sample_packing": "{im[15:0], re[15:0]} (uint32, Re in [15:0] signed Q1.15, Im in [31:16] signed Q1.15)",
+  "stage_checksums_1024": {
+    "0_input_rowmajor": {
+      "crc32_hex": "0xB94126FE",
+      "num_elements": 1048576,
+      "sha256": "b9f75e1e7a4fd35f35aa5eb9c513880227fdb16b20b40790afe8b6a0251b864f",
+      "word_bits": 32
+    },
+    "1_after_row_fft_sch22211": {
+      "crc32_hex": "0x1407B81F",
+      "num_elements": 1048576,
+      "sha256": "cafacb938abd77dfe8ca0b6ed30ac847697d7d76282c0235d5475c57145aa3ec",
+      "word_bits": 32
+    },
+    "2_stage1_uram64_words": {
+      "crc32_hex": "0x9A04BDF6",
+      "num_elements": 524288,
+      "sha256": "cdb27b411b7ab2328998d5333727c0ec8156e67e803f3db0eafbac7ffbb02231",
+      "word_bits": 64
+    },
+    "3_stage2_hbm_axi256_beats": {
+      "crc32_hex": "0xBE0DE882",
+      "num_elements": 1048576,
+      "sha256": "61d54c212bfe9b952b8be880e0afcc9a6e4d667fa64b5b243c0cd2b275bd369f",
+      "word_bits": 32
+    },
+    "4_stage4_transposed_colmajor": {
+      "crc32_hex": "0xDAB9B1F2",
+      "num_elements": 1048576,
+      "sha256": "b121e64e4a39a22159fda0511b595d7f8d26acea87facb2ce184073efcd1cb0b",
+      "word_bits": 32
+    },
+    "5_final_col_fft_colmajor_sch22211": {
+      "crc32_hex": "0x2AC4AEAC",
+      "num_elements": 1048576,
+      "sha256": "c4bff328f56026094b1702b4e51f3346da121339f4311a2f780d3b1f5ad0fb3b",
+      "word_bits": 32
+    },
+    "5_final_col_fft_colmajor_sch22222": {
+      "crc32_hex": "0x1303229B",
+      "num_elements": 1048576,
+      "sha256": "3c24ccb533470c7e109308301286262b39a55664b4830b2a5aea0f3f0c0583a5",
+      "word_bits": 32
+    }
+  },
+  "uram64_packing": "{sample_odd[31:0], sample_even[31:0]} (uint64)"
+}

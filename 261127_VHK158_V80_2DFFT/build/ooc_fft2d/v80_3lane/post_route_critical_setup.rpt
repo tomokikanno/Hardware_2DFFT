@@ -1,0 +1,287 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date              : Fri Nov 27 17:51:13 2026
+| Host              : JPC20661538 running 64-bit Rocky Linux release 8.10 (Green Obsidian)
+| Command           : report_timing -setup -max_paths 5 -file /mnt/work/shuto/VHK158/build/ooc_fft2d/v80_3lane/post_route_critical_setup.rpt
+| Design            : fft2d_hbm_subsystem
+| Device            : xcv80-lsva4737
+| Speed File        : -2MHP  PRODUCTION 2.04 2024-08-06
+| Design State      : Physopt postRoute
+| Temperature Grade : E
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             0.052ns  (required time - arrival time)
+  Source:                 gen_lanes[0].u_lane/u_axi_wr_master/b_cnt_q_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Destination:            gen_lanes[0].u_lane/u_axi_wr_master/w_cnt_q_reg[1]_fret/D
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            2.500ns  (aclk rise@2.500ns - aclk rise@0.000ns)
+  Data Path Delay:        2.333ns  (logic 0.953ns (40.843%)  route 1.380ns (59.157%))
+  Logic Levels:           10  (LOOKAHEAD8=3 LUT2=1 LUT4=1 LUT6=1 LUTCY1=1 LUTCY2=3)
+  Clock Path Skew:        -0.074ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.053ns = ( 4.553 - 2.500 ) 
+    Source Clock Delay      (SCD):    2.408ns
+    Clock Pessimism Removal (CPR):    0.281ns
+  Clock Uncertainty:      0.047ns  (CJ)/2 + PE + PJ
+    Clock Jitter             (CJ):    0.093ns
+    Phase Error              (PE):    0.000ns
+    Phase Jitter             (PJ):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=44728, unset)        2.408     2.408    gen_lanes[0].u_lane/u_axi_wr_master/aclk
+    SLICE_X184Y106       FDRE                                         r  gen_lanes[0].u_lane/u_axi_wr_master/b_cnt_q_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X184Y106       FDRE (Prop_GFF_SLICEL_C_Q)
+                                                      0.092     2.500 f  gen_lanes[0].u_lane/u_axi_wr_master/b_cnt_q_reg[0]/Q
+                         net (fo=11, routed)          0.259     2.759    gen_lanes[0].u_lane/u_axi_wr_master/claim_tile_ptr_q_reg[2]_i_31/I3
+    SLICE_X184Y107       LUTCY2 (Prop_A6LUT_SLICEL_I3_GE)
+                                                      0.071     2.830 r  gen_lanes[0].u_lane/u_axi_wr_master/claim_tile_ptr_q_reg[2]_i_31/LUTCY2_INST/GE
+                         net (fo=1, routed)           0.039     2.869    gen_lanes[0].u_lane/u_axi_wr_master/claim_tile_ptr_q_reg[2]_i_31_n_0
+    SLICE_X184Y107       LOOKAHEAD8 (Prop_LOOKAHEAD8_SLICEL_GEA_COUTH)
+                                                      0.242     3.111 r  gen_lanes[0].u_lane/u_axi_wr_master/claim_tile_ptr_q_reg[2]_i_26/COUTH
+                         net (fo=3, routed)           0.002     3.113    gen_lanes[0].u_lane/u_axi_wr_master/claim_tile_ptr_q_reg[2]_i_26_n_3
+    SLICE_X184Y108       LOOKAHEAD8 (Prop_LOOKAHEAD8_SLICEL_CIN_COUTB)
+                                                      0.052     3.165 r  gen_lanes[0].u_lane/u_axi_wr_master/claim_tile_ptr_q_reg[2]_i_30/COUTB
+                         net (fo=2, routed)           0.011     3.176    gen_lanes[0].u_lane/u_axi_wr_master/claim_tile_ptr_q_reg[2]_i_25/I4
+    SLICE_X184Y108       LUTCY1 (Prop_C5LUT_SLICEL_I4_O)
+                                                      0.059     3.235 f  gen_lanes[0].u_lane/u_axi_wr_master/claim_tile_ptr_q_reg[2]_i_25/LUTCY1_INST/O
+                         net (fo=1, routed)           0.272     3.507    gen_lanes[0].u_lane/u_axi_wr_master/b_outstanding1_out[10]
+    SLICE_X185Y108       LUT4 (Prop_H6LUT_SLICEM_I2_O)
+                                                      0.049     3.556 f  gen_lanes[0].u_lane/u_axi_wr_master/claim_tile_ptr_q[2]_i_8/O
+                         net (fo=1, routed)           0.265     3.821    gen_lanes[0].u_lane/u_axi_wr_master/claim_tile_ptr_q[2]_i_8_n_0
+    SLICE_X187Y106       LUT6 (Prop_A6LUT_SLICEM_I5_O)
+                                                      0.029     3.850 r  gen_lanes[0].u_lane/u_axi_wr_master/claim_tile_ptr_q[2]_i_1/O
+                         net (fo=14, routed)          0.237     4.087    gen_lanes[0].u_lane/u_axi_wr_master/claim_tile_ptr_q0
+    SLICE_X186Y106       LUT2 (Prop_D6LUT_SLICEL_I1_O)
+                                                      0.087     4.174 r  gen_lanes[0].u_lane/u_axi_wr_master/launched_cnt_q[0]_i_1/O
+                         net (fo=5, routed)           0.217     4.391    gen_lanes[0].u_lane/u_axi_wr_master/w_cnt_q_reg[1]_fret_i_2/I3
+    SLICE_X185Y106       LUTCY2 (Prop_A6LUT_SLICEM_I3_O)
+                                                      0.074     4.465 r  gen_lanes[0].u_lane/u_axi_wr_master/w_cnt_q_reg[1]_fret_i_2/LUTCY2_INST/O
+                         net (fo=3, routed)           0.016     4.481    gen_lanes[0].u_lane/u_axi_wr_master/w_cnt_q_reg[1]_fret_i_3/I4
+    SLICE_X185Y106       LUTCY2 (Prop_B6LUT_SLICEM_I4_O)
+                                                      0.062     4.543 r  gen_lanes[0].u_lane/u_axi_wr_master/w_cnt_q_reg[1]_fret_i_3/LUTCY2_INST/O
+                         net (fo=1, routed)           0.000     4.543    gen_lanes[0].u_lane/u_axi_wr_master/w_cnt_q_reg[1]_fret_i_3_n_2
+    SLICE_X185Y106       LOOKAHEAD8 (Prop_LOOKAHEAD8_SLICEM_CYB_COUTF)
+                                                      0.136     4.679 r  gen_lanes[0].u_lane/u_axi_wr_master/w_cnt_q_reg[1]_fret_i_1/COUTF
+                         net (fo=1, routed)           0.062     4.741    gen_lanes[0].u_lane/u_axi_wr_master/w_allow0
+    SLICE_X185Y106       FDRE                                         r  gen_lanes[0].u_lane/u_axi_wr_master/w_cnt_q_reg[1]_fret/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)       2.500     2.500 r  
+                                                      0.000     2.500 r  aclk (IN)
+                         net (fo=44728, unset)        2.053     4.553    gen_lanes[0].u_lane/u_axi_wr_master/aclk
+    SLICE_X185Y106       FDRE                                         r  gen_lanes[0].u_lane/u_axi_wr_master/w_cnt_q_reg[1]_fret/C
+                         clock pessimism              0.281     4.834    
+                         clock uncertainty           -0.047     4.787    
+    SLICE_X185Y106       FDRE (Setup_FFF2_SLICEM_C_D)
+                                                      0.006     4.793    gen_lanes[0].u_lane/u_axi_wr_master/w_cnt_q_reg[1]_fret
+  -------------------------------------------------------------------
+                         required time                          4.793    
+                         arrival time                          -4.741    
+  -------------------------------------------------------------------
+                         slack                                  0.052    
+
+Slack (MET) :             0.064ns  (required time - arrival time)
+  Source:                 gen_lanes[2].u_lane/u_row_strip_buf/wr_idx_q_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Destination:            gen_lanes[2].u_lane/u_row_strip_buf/gen_uram_macro.u_uram_sdpram/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_uram_3/EN_B
+                            (rising edge-triggered cell URAM288E5 clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            2.500ns  (aclk rise@2.500ns - aclk rise@0.000ns)
+  Data Path Delay:        1.824ns  (logic 0.554ns (30.376%)  route 1.270ns (69.624%))
+  Logic Levels:           3  (LOOKAHEAD8=1 LUT4=1 LUTCY2=1)
+  Clock Path Skew:        -0.237ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.973ns = ( 4.473 - 2.500 ) 
+    Source Clock Delay      (SCD):    2.394ns
+    Clock Pessimism Removal (CPR):    0.185ns
+  Clock Uncertainty:      0.047ns  (CJ)/2 + PE + PJ
+    Clock Jitter             (CJ):    0.093ns
+    Phase Error              (PE):    0.000ns
+    Phase Jitter             (PJ):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=44728, unset)        2.394     2.394    gen_lanes[2].u_lane/u_row_strip_buf/aclk
+    SLICE_X167Y114       FDRE                                         r  gen_lanes[2].u_lane/u_row_strip_buf/wr_idx_q_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X167Y114       FDRE (Prop_BFF2_SLICEM_C_Q)
+                                                      0.091     2.485 f  gen_lanes[2].u_lane/u_row_strip_buf/wr_idx_q_reg[0]/Q
+                         net (fo=11, routed)          0.313     2.799    gen_lanes[2].u_lane/u_row_strip_buf/gen_row_xfft.u_row_fft_i_18__1/I2
+    SLICE_X167Y113       LUTCY2 (Prop_A6LUT_SLICEM_I2_GE)
+                                                      0.132     2.931 r  gen_lanes[2].u_lane/u_row_strip_buf/gen_row_xfft.u_row_fft_i_18__1/LUTCY2_INST/GE
+                         net (fo=1, routed)           0.036     2.967    gen_lanes[2].u_lane/u_row_strip_buf/gen_row_xfft.u_row_fft_i_18__1_n_0
+    SLICE_X167Y113       LOOKAHEAD8 (Prop_LOOKAHEAD8_SLICEM_GEA_COUTH)
+                                                      0.242     3.209 r  gen_lanes[2].u_lane/u_row_strip_buf/gen_row_xfft.u_row_fft_i_7__1/COUTH
+                         net (fo=6, routed)           0.217     3.426    gen_lanes[2].u_lane/u_row_strip_buf/can_write0
+    SLICE_X169Y113       LUT4 (Prop_B6LUT_SLICEM_I0_O)
+                                                      0.089     3.515 r  gen_lanes[2].u_lane/u_row_strip_buf/gen_uram_macro.u_uram_sdpram_i_1__3/O
+                         net (fo=18, routed)          0.704     4.218    gen_lanes[2].u_lane/u_row_strip_buf/gen_uram_macro.u_uram_sdpram/xpm_memory_base_inst/ena
+    URAM288_X3Y28        URAM288E5                                    r  gen_lanes[2].u_lane/u_row_strip_buf/gen_uram_macro.u_uram_sdpram/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_uram_3/EN_B
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)       2.500     2.500 r  
+                                                      0.000     2.500 r  aclk (IN)
+                         net (fo=44728, unset)        1.973     4.473    gen_lanes[2].u_lane/u_row_strip_buf/gen_uram_macro.u_uram_sdpram/xpm_memory_base_inst/clka
+    URAM288_X3Y28        URAM288E5                                    r  gen_lanes[2].u_lane/u_row_strip_buf/gen_uram_macro.u_uram_sdpram/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_uram_3/CLK
+                         clock pessimism              0.185     4.658    
+                         clock uncertainty           -0.047     4.611    
+    URAM288_X3Y28        URAM288E5 (Setup_URAM288_CLK_EN_B)
+                                                     -0.329     4.282    gen_lanes[2].u_lane/u_row_strip_buf/gen_uram_macro.u_uram_sdpram/xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg_uram_3
+  -------------------------------------------------------------------
+                         required time                          4.282    
+                         arrival time                          -4.218    
+  -------------------------------------------------------------------
+                         slack                                  0.064    
+
+Slack (MET) :             0.066ns  (required time - arrival time)
+  Source:                 fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Destination:            fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell SRLC32E clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            2.500ns  (aclk rise@2.500ns - aclk rise@0.000ns)
+  Data Path Delay:        2.048ns  (logic 0.093ns (4.542%)  route 1.955ns (95.458%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.169ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.008ns = ( 4.508 - 2.500 ) 
+    Source Clock Delay      (SCD):    2.361ns
+    Clock Pessimism Removal (CPR):    0.184ns
+  Clock Uncertainty:      0.047ns  (CJ)/2 + PE + PJ
+    Clock Jitter             (CJ):    0.093ns
+    Phase Error              (PE):    0.000ns
+    Phase Jitter             (PJ):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=44728, unset)        2.361     2.361    fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>
+    SLICE_X166Y43        FDRE                                         r  fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X166Y43        FDRE (Prop_DFF2_SLICEL_C_Q)
+                                                      0.093     2.454 r  fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>
+                         net (fo=5523, routed)        1.955     4.409    fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X155Y21        SRLC32E                                      r  fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)       2.500     2.500 r  
+                                                      0.000     2.500 r  aclk (IN)
+                         net (fo=44728, unset)        2.008     4.508    fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X155Y21        SRLC32E                                      r  fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         clock pessimism              0.184     4.692    
+                         clock uncertainty           -0.047     4.646    
+    SLICE_X155Y21        SRLC32E (Setup_G6LUT_SLICEM_CLK_CE)
+                                                     -0.171     4.475    fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          4.475    
+                         arrival time                          -4.409    
+  -------------------------------------------------------------------
+                         slack                                  0.066    
+
+Slack (MET) :             0.066ns  (required time - arrival time)
+  Source:                 fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Destination:            fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell SRLC32E clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            2.500ns  (aclk rise@2.500ns - aclk rise@0.000ns)
+  Data Path Delay:        2.048ns  (logic 0.093ns (4.542%)  route 1.955ns (95.458%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.169ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.008ns = ( 4.508 - 2.500 ) 
+    Source Clock Delay      (SCD):    2.361ns
+    Clock Pessimism Removal (CPR):    0.184ns
+  Clock Uncertainty:      0.047ns  (CJ)/2 + PE + PJ
+    Clock Jitter             (CJ):    0.093ns
+    Phase Error              (PE):    0.000ns
+    Phase Jitter             (PJ):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=44728, unset)        2.361     2.361    fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>
+    SLICE_X166Y43        FDRE                                         r  fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X166Y43        FDRE (Prop_DFF2_SLICEL_C_Q)
+                                                      0.093     2.454 r  fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>
+                         net (fo=5523, routed)        1.955     4.409    fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X155Y21        SRLC32E                                      r  fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)       2.500     2.500 r  
+                                                      0.000     2.500 r  aclk (IN)
+                         net (fo=44728, unset)        2.008     4.508    fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X155Y21        SRLC32E                                      r  fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         clock pessimism              0.184     4.692    
+                         clock uncertainty           -0.047     4.646    
+    SLICE_X155Y21        SRLC32E (Setup_C6LUT_SLICEM_CLK_CE)
+                                                     -0.171     4.475    fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          4.475    
+                         arrival time                          -4.409    
+  -------------------------------------------------------------------
+                         slack                                  0.066    
+
+Slack (MET) :             0.066ns  (required time - arrival time)
+  Source:                 fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell FDRE clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Destination:            fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                            (rising edge-triggered cell SRLC32E clocked by aclk  {rise@0.000ns fall@1.250ns period=2.500ns})
+  Path Group:             aclk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            2.500ns  (aclk rise@2.500ns - aclk rise@0.000ns)
+  Data Path Delay:        2.048ns  (logic 0.093ns (4.542%)  route 1.955ns (95.458%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.169ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.008ns = ( 4.508 - 2.500 ) 
+    Source Clock Delay      (SCD):    2.361ns
+    Clock Pessimism Removal (CPR):    0.184ns
+  Clock Uncertainty:      0.047ns  (CJ)/2 + PE + PJ
+    Clock Jitter             (CJ):    0.093ns
+    Phase Error              (PE):    0.000ns
+    Phase Jitter             (PJ):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock aclk rise edge)       0.000     0.000 r  
+                                                      0.000     0.000 r  aclk (IN)
+                         net (fo=44728, unset)        2.361     2.361    fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>
+    SLICE_X166Y43        FDRE                                         r  fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+    SLICE_X166Y43        FDRE (Prop_DFF2_SLICEL_C_Q)
+                                                      0.093     2.454 r  fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>
+                         net (fo=5523, routed)        1.955     4.409    fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X155Y21        SRLC32E                                      r  fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------    -------------------
+
+                         (clock aclk rise edge)       2.500     2.500 r  
+                                                      0.000     2.500 r  aclk (IN)
+                         net (fo=44728, unset)        2.008     4.508    fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+    SLICE_X155Y21        SRLC32E                                      r  fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+                         clock pessimism              0.184     4.692    
+                         clock uncertainty           -0.047     4.646    
+    SLICE_X155Y21        SRLC32E (Setup_A6LUT_SLICEM_CLK_CE)
+                                                     -0.171     4.475    fft2d_hbm_subsystem/fft2d_lane__parameterized1/xfft_1024_fixed__1/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>/<hidden>
+  -------------------------------------------------------------------
+                         required time                          4.475    
+                         arrival time                          -4.409    
+  -------------------------------------------------------------------
+                         slack                                  0.066    
+
+
+
+

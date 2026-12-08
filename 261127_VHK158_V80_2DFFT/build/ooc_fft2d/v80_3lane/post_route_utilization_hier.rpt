@@ -1,0 +1,105 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Fri Nov 27 17:50:59 2026
+| Host         : JPC20661538 running 64-bit Rocky Linux release 8.10 (Green Obsidian)
+| Command      : report_utilization -hierarchical -hierarchical_depth 4 -file /mnt/work/shuto/VHK158/build/ooc_fft2d/v80_3lane/post_route_utilization_hier.rpt
+| Design       : fft2d_hbm_subsystem
+| Device       : xcv80-lsva4737-2MHP-e-S
+| Speed File   : -2MHP
+| Design State : Physopt postRoute
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++------------------------------------+-------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+|              Instance              |                Module               | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++------------------------------------+-------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+| fft2d_hbm_subsystem                |                               (top) |      25985 |      17612 |    1998 | 6375 | 32378 |     12 |     42 |   24 |         48 |
+|   (fft2d_hbm_subsystem)            |                               (top) |        155 |        155 |       0 |    0 |   546 |      0 |      0 |    0 |          0 |
+|   gen_lanes[0].u_lane              |                          fft2d_lane |       8332 |       5541 |     666 | 2125 | 10177 |      4 |     14 |    8 |         16 |
+|     (gen_lanes[0].u_lane)          |                          fft2d_lane |        232 |        232 |       0 |    0 |   243 |      0 |      0 |    0 |          0 |
+|     (u_rd_prefetch_fifo)           |             tile_prefetch_fifo_2250 |        304 |        156 |     148 |    0 |   126 |      0 |      0 |    0 |          0 |
+|     (u_wr_transpose_fifo)          |            tile_transpose_fifo_2252 |        220 |         72 |     148 |    0 |    62 |      0 |      0 |    0 |          0 |
+|     gen_col_xfft.u_col_fft         |                  xfft_1024_fixed__3 |       3250 |       2042 |     145 | 1063 |  4395 |      0 |      3 |    0 |          8 |
+|       U0                           |                     xfft_v9_1_15__3 |       3250 |       2042 |     145 | 1063 |  4395 |      0 |      3 |    0 |          8 |
+|         i_synth                    |                 xfft_v9_1_15_viv__3 |       3250 |       2042 |     145 | 1063 |  4395 |      0 |      3 |    0 |          8 |
+|     gen_row_xfft.u_row_fft         |                  xfft_1024_fixed__2 |       3231 |       2024 |     145 | 1062 |  4394 |      0 |      3 |    0 |          8 |
+|       U0                           |                     xfft_v9_1_15__2 |       3231 |       2024 |     145 | 1062 |  4394 |      0 |      3 |    0 |          8 |
+|         i_synth                    |                 xfft_v9_1_15_viv__2 |       3231 |       2024 |     145 | 1062 |  4394 |      0 |      3 |    0 |          8 |
+|     u_axi_rd_master                |                  axi_tile_rd_master |        104 |        104 |       0 |    0 |    89 |      0 |      0 |    0 |          0 |
+|     u_axi_wr_master                |                  axi_tile_wr_master |        169 |        169 |       0 |    0 |   112 |      0 |      0 |    0 |          0 |
+|     u_col_strip_buf                | uram_strip_buf__parameterized0_2246 |        131 |         91 |      40 |    0 |   143 |      0 |      0 |    4 |          0 |
+|       (u_col_strip_buf)            | uram_strip_buf__parameterized0_2246 |        131 |         91 |      40 |    0 |    79 |      0 |      0 |    0 |          0 |
+|       gen_uram_macro.u_uram_sdpram |                xpm_memory_sdpram__1 |          0 |          0 |       0 |    0 |    64 |      0 |      0 |    4 |          0 |
+|         xpm_memory_base_inst       |                  xpm_memory_base__1 |          0 |          0 |       0 |    0 |    64 |      0 |      0 |    4 |          0 |
+|     u_in_axis_slice                |                 axi_skid_slice_2247 |         31 |         31 |       0 |    0 |    66 |      0 |      0 |    0 |          0 |
+|     u_out_axis_slice               |                 axi_skid_slice_2248 |         25 |         25 |       0 |    0 |    68 |      0 |      0 |    0 |          0 |
+|     u_pingpong_ctrl                |            frame_pingpong_ctrl_2249 |        506 |        506 |       0 |    0 |   303 |      0 |      0 |    0 |          0 |
+|     u_row_strip_buf                |                 uram_strip_buf_2251 |        133 |         93 |      40 |    0 |   176 |      0 |      0 |    4 |          0 |
+|       (u_row_strip_buf)            |                 uram_strip_buf_2251 |        133 |         93 |      40 |    0 |   112 |      0 |      0 |    0 |          0 |
+|       gen_uram_macro.u_uram_sdpram |                xpm_memory_sdpram__2 |          0 |          0 |       0 |    0 |    64 |      0 |      0 |    4 |          0 |
+|         xpm_memory_base_inst       |                  xpm_memory_base__2 |          0 |          0 |       0 |    0 |    64 |      0 |      0 |    4 |          0 |
+|   gen_lanes[1].u_lane              |          fft2d_lane__parameterized0 |       8172 |       5381 |     666 | 2125 | 10148 |      4 |     14 |    8 |         16 |
+|     (gen_lanes[1].u_lane)          |          fft2d_lane__parameterized0 |        188 |        188 |       0 |    0 |   239 |      0 |      0 |    0 |          0 |
+|     (u_rd_prefetch_fifo)           |             tile_prefetch_fifo_1011 |        306 |        158 |     148 |    0 |   126 |      0 |      0 |    0 |          0 |
+|     (u_wr_transpose_fifo)          |            tile_transpose_fifo_1013 |        218 |         70 |     148 |    0 |    62 |      0 |      0 |    0 |          0 |
+|     gen_col_xfft.u_col_fft         |                  xfft_1024_fixed__5 |       3254 |       2046 |     145 | 1063 |  4395 |      0 |      3 |    0 |          8 |
+|       U0                           |                     xfft_v9_1_15__5 |       3254 |       2046 |     145 | 1063 |  4395 |      0 |      3 |    0 |          8 |
+|         i_synth                    |                 xfft_v9_1_15_viv__5 |       3254 |       2046 |     145 | 1063 |  4395 |      0 |      3 |    0 |          8 |
+|     gen_row_xfft.u_row_fft         |                  xfft_1024_fixed__4 |       3226 |       2019 |     145 | 1062 |  4394 |      0 |      3 |    0 |          8 |
+|       U0                           |                     xfft_v9_1_15__4 |       3226 |       2019 |     145 | 1062 |  4394 |      0 |      3 |    0 |          8 |
+|         i_synth                    |                 xfft_v9_1_15_viv__4 |       3226 |       2019 |     145 | 1062 |  4394 |      0 |      3 |    0 |          8 |
+|     u_axi_rd_master                |  axi_tile_rd_master__parameterized0 |        103 |        103 |       0 |    0 |    89 |      0 |      0 |    0 |          0 |
+|     u_axi_wr_master                |  axi_tile_wr_master__parameterized0 |        171 |        171 |       0 |    0 |   112 |      0 |      0 |    0 |          0 |
+|     u_col_strip_buf                | uram_strip_buf__parameterized0_1007 |        130 |         90 |      40 |    0 |   143 |      0 |      0 |    4 |          0 |
+|       (u_col_strip_buf)            | uram_strip_buf__parameterized0_1007 |        130 |         90 |      40 |    0 |    79 |      0 |      0 |    0 |          0 |
+|       gen_uram_macro.u_uram_sdpram |                xpm_memory_sdpram__3 |          0 |          0 |       0 |    0 |    64 |      0 |      0 |    4 |          0 |
+|         xpm_memory_base_inst       |                  xpm_memory_base__3 |          0 |          0 |       0 |    0 |    64 |      0 |      0 |    4 |          0 |
+|     u_in_axis_slice                |                 axi_skid_slice_1008 |         31 |         31 |       0 |    0 |    66 |      0 |      0 |    0 |          0 |
+|     u_out_axis_slice               |                 axi_skid_slice_1009 |         28 |         28 |       0 |    0 |    68 |      0 |      0 |    0 |          0 |
+|     u_pingpong_ctrl                |            frame_pingpong_ctrl_1010 |        389 |        389 |       0 |    0 |   278 |      0 |      0 |    0 |          0 |
+|     u_row_strip_buf                |                 uram_strip_buf_1012 |        132 |         92 |      40 |    0 |   176 |      0 |      0 |    4 |          0 |
+|       (u_row_strip_buf)            |                 uram_strip_buf_1012 |        132 |         92 |      40 |    0 |   112 |      0 |      0 |    0 |          0 |
+|       gen_uram_macro.u_uram_sdpram |                xpm_memory_sdpram__4 |          0 |          0 |       0 |    0 |    64 |      0 |      0 |    4 |          0 |
+|         xpm_memory_base_inst       |                  xpm_memory_base__4 |          0 |          0 |       0 |    0 |    64 |      0 |      0 |    4 |          0 |
+|   gen_lanes[2].u_lane              |          fft2d_lane__parameterized1 |       8174 |       5383 |     666 | 2125 | 10147 |      4 |     14 |    8 |         16 |
+|     (gen_lanes[2].u_lane)          |          fft2d_lane__parameterized1 |        202 |        202 |       0 |    0 |   239 |      0 |      0 |    0 |          0 |
+|     (u_rd_prefetch_fifo)           |                  tile_prefetch_fifo |        306 |        158 |     148 |    0 |   126 |      0 |      0 |    0 |          0 |
+|     (u_wr_transpose_fifo)          |                 tile_transpose_fifo |        217 |         69 |     148 |    0 |    62 |      0 |      0 |    0 |          0 |
+|     gen_col_xfft.u_col_fft         |                  xfft_1024_fixed__1 |       3252 |       2044 |     145 | 1063 |  4395 |      0 |      3 |    0 |          8 |
+|       U0                           |                     xfft_v9_1_15__1 |       3252 |       2044 |     145 | 1063 |  4395 |      0 |      3 |    0 |          8 |
+|         i_synth                    |                 xfft_v9_1_15_viv__1 |       3252 |       2044 |     145 | 1063 |  4395 |      0 |      3 |    0 |          8 |
+|     gen_row_xfft.u_row_fft         |                     xfft_1024_fixed |       3224 |       2017 |     145 | 1062 |  4394 |      0 |      3 |    0 |          8 |
+|       U0                           |                        xfft_v9_1_15 |       3224 |       2017 |     145 | 1062 |  4394 |      0 |      3 |    0 |          8 |
+|         i_synth                    |                    xfft_v9_1_15_viv |       3224 |       2017 |     145 | 1062 |  4394 |      0 |      3 |    0 |          8 |
+|     u_axi_rd_master                |  axi_tile_rd_master__parameterized1 |        103 |        103 |       0 |    0 |    89 |      0 |      0 |    0 |          0 |
+|     u_axi_wr_master                |  axi_tile_wr_master__parameterized1 |        162 |        162 |       0 |    0 |   111 |      0 |      0 |    0 |          0 |
+|     u_col_strip_buf                |      uram_strip_buf__parameterized0 |        132 |         92 |      40 |    0 |   143 |      0 |      0 |    4 |          0 |
+|       (u_col_strip_buf)            |      uram_strip_buf__parameterized0 |        132 |         92 |      40 |    0 |    79 |      0 |      0 |    0 |          0 |
+|       gen_uram_macro.u_uram_sdpram |                xpm_memory_sdpram__5 |          0 |          0 |       0 |    0 |    64 |      0 |      0 |    4 |          0 |
+|         xpm_memory_base_inst       |                  xpm_memory_base__5 |          0 |          0 |       0 |    0 |    64 |      0 |      0 |    4 |          0 |
+|     u_in_axis_slice                |                      axi_skid_slice |         32 |         32 |       0 |    0 |    66 |      0 |      0 |    0 |          0 |
+|     u_out_axis_slice               |                    axi_skid_slice_1 |         28 |         28 |       0 |    0 |    68 |      0 |      0 |    0 |          0 |
+|     u_pingpong_ctrl                |                 frame_pingpong_ctrl |        385 |        385 |       0 |    0 |   278 |      0 |      0 |    0 |          0 |
+|     u_row_strip_buf                |                      uram_strip_buf |        132 |         92 |      40 |    0 |   176 |      0 |      0 |    4 |          0 |
+|       (u_row_strip_buf)            |                      uram_strip_buf |        132 |         92 |      40 |    0 |   112 |      0 |      0 |    0 |          0 |
+|       gen_uram_macro.u_uram_sdpram |                   xpm_memory_sdpram |          0 |          0 |       0 |    0 |    64 |      0 |      0 |    4 |          0 |
+|         xpm_memory_base_inst       |                     xpm_memory_base |          0 |          0 |       0 |    0 |    64 |      0 |      0 |    4 |          0 |
+|   u_axi_tile_arbiter               |                    axi_tile_arbiter |        684 |        684 |       0 |    0 |  1065 |      0 |      0 |    0 |          0 |
+|     u_w_slice                      |      axi_skid_slice__parameterized1 |        427 |        427 |       0 |    0 |   518 |      0 |      0 |    0 |          0 |
+|     u_ar_slice                     |      axi_skid_slice__parameterized0 |        130 |        130 |       0 |    0 |   136 |      0 |      0 |    0 |          0 |
+|     u_aw_slice                     |    axi_skid_slice__parameterized0_0 |        114 |        114 |       0 |    0 |   136 |      0 |      0 |    0 |          0 |
+|     u_r_slice                      |      axi_skid_slice__parameterized3 |          5 |          5 |       0 |    0 |   260 |      0 |      0 |    0 |          0 |
+|   u_csr                            |                           fft2d_csr |        472 |        472 |       0 |    0 |   295 |      0 |      0 |    0 |          0 |
++------------------------------------+-------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

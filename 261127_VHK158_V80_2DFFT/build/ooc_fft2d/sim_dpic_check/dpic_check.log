@@ -1,0 +1,50 @@
+#-----------------------------------------------------------
+# xsim v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Fri Nov 27 15:59:47 2026
+# Process ID         : 681643
+# Current directory  : /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_dpic_check
+# Command line       : xsim -log dpic_check.log -mode tcl -source {xsim.dir/sim_dpic_check/xsim_script.tcl}
+# Log file           : /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_dpic_check/dpic_check.log
+# Journal file       : /mnt/work/shuto/VHK158/build/ooc_fft2d/sim_dpic_check/xsim.jou
+# Running On         : JPC20661538
+# Platform           : Rocky
+# Operating System   : Rocky Linux release 8.10 (Green Obsidian)
+# Processor Detail   : AMD Ryzen 7 H 255 w/ Radeon 780M Graphics
+# CPU Frequency      : 400.000 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 63873 MB
+# Swap memory        : 68719 MB
+# Total Virtual      : 132593 MB
+# Available Virtual  : 109183 MB
+#-----------------------------------------------------------
+source xsim.dir/sim_dpic_check/xsim_script.tcl
+# xsim {sim_dpic_check} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+Note:   - SCALING_SCH: in_ptr = 1, out_ptr = 1
+Time: 0 ps  Iteration: 0  Process: /tb_verify_xfft_dpic/u_vhdl/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94240  File: /tools/Xilinx/2025.2/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:     - C_CHANNELS  = 1
+Time: 0 ps  Iteration: 0  Process: /tb_verify_xfft_dpic/u_vhdl/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94240  File: /tools/Xilinx/2025.2/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:     - field_width = 10
+Time: 0 ps  Iteration: 0  Process: /tb_verify_xfft_dpic/u_vhdl/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94240  File: /tools/Xilinx/2025.2/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:   - Copying SCALE_SCH from 10 downto 1 to 10 downto 1
+Time: 0 ps  Iteration: 0  Process: /tb_verify_xfft_dpic/u_vhdl/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94240  File: /tools/Xilinx/2025.2/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:   - SCALING_SCH: in_ptr = 1, out_ptr = 1
+Time: 0 ps  Iteration: 1  Process: /tb_verify_xfft_dpic/u_vhdl/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94240  File: /tools/Xilinx/2025.2/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:     - C_CHANNELS  = 1
+Time: 0 ps  Iteration: 1  Process: /tb_verify_xfft_dpic/u_vhdl/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94240  File: /tools/Xilinx/2025.2/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:     - field_width = 10
+Time: 0 ps  Iteration: 1  Process: /tb_verify_xfft_dpic/u_vhdl/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94240  File: /tools/Xilinx/2025.2/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+Note:   - Copying SCALE_SCH from 10 downto 1 to 10 downto 1
+Time: 0 ps  Iteration: 1  Process: /tb_verify_xfft_dpic/u_vhdl/U0/i_synth/axi_wrapper/gen_config_fifo_in/line__94240  File: /tools/Xilinx/2025.2/Vivado/data/ip/xilinx/xfft_v9_1/hdl/xfft_v9_1_vh_rfs.vhd
+[VERIFY_DPIC] Checked 3072 complex samples vs VHDL xfft_v9_1_15: mismatches = 0
+[VERIFY_DPIC] PASS: 100.000% BIT-EXACT EQUIVALENCE VERIFIED!
+$finish called at time : 14253750 ps : File "/mnt/work/shuto/VHK158/tb/core/tb_verify_xfft_dpic.sv" Line 118
+run: Time (s): cpu = 00:00:00 ; elapsed = 00:00:21 . Memory (MB): peak = 1650.199 ; gain = 0.000 ; free physical = 31494 ; free virtual = 103844
+exit
+INFO: xsimkernel Simulation Memory Usage: 560464 KB (Peak: 616268 KB), Simulation CPU Usage: 21440 ms
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 16:00:11 2026...

@@ -1,0 +1,37 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (lin64) Build 6299465 Fri Nov 14 12:34:56 MST 2025
+| Date         : Fri Nov 27 15:53:07 2026
+| Host         : JPC20661538 running 64-bit Rocky Linux release 8.10 (Green Obsidian)
+| Command      : report_utilization -hierarchical -hierarchical_depth 4 -file /mnt/work/shuto/VHK158/platform/vhk158_ps/reports/post_synth_hierarchical_util.rpt
+| Design       : vhk158_hbm_bench_bd_wrapper
+| Device       : xcvh1582-vsva3697-2MP-e-S
+| Speed File   : -2MP
+| Design State : Synthesized
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-----------------------------+------------------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+|           Instance          |                                 Module                                 | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++-----------------------------+------------------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+| vhk158_hbm_bench_bd_wrapper |                                                                  (top) |      23659 |      22646 |    1008 |    5 | 21194 |      0 |      0 |    0 |          0 |
+|   vhk158_hbm_bench_bd_i     |                                                    vhk158_hbm_bench_bd |      23659 |      22646 |    1008 |    5 | 21194 |      0 |      0 |    0 |          0 |
+|     smartconnect_ctrl       |                                vhk158_hbm_bench_bd_smartconnect_ctrl_0 |        825 |        822 |       0 |    3 |  1987 |      0 |      0 |    0 |          0 |
+|       inst                  |                        vhk158_hbm_bench_bd_smartconnect_ctrl_0_bd_265d |        825 |        822 |       0 |    3 |  1987 |      0 |      0 |    0 |          0 |
+|         clk_map             |            vhk158_hbm_bench_bd_smartconnect_ctrl_0_clk_map_imp_1FHX01X |         41 |         38 |       0 |    3 |    92 |      0 |      0 |    0 |          0 |
+|         s00_entry_pipeline  | vhk158_hbm_bench_bd_smartconnect_ctrl_0_s00_entry_pipeline_imp_1HV0V31 |        705 |        705 |       0 |    0 |   941 |      0 |      0 |    0 |          0 |
+|         s00_nodes           |          vhk158_hbm_bench_bd_smartconnect_ctrl_0_s00_nodes_imp_1NU2DZB |         67 |         67 |       0 |    0 |   929 |      0 |      0 |    0 |          0 |
+|     hbm_bench_0             |                                      vhk158_hbm_bench_bd_hbm_bench_0_0 |      22793 |      21785 |    1008 |    0 | 19121 |      0 |      0 |    0 |          0 |
+|       inst                  |                vhk158_hbm_bench_bd_hbm_bench_0_0_hbm_bench_top_wrapper |      22793 |      21785 |    1008 |    0 | 19121 |      0 |      0 |    0 |          0 |
+|         u_top               |                        vhk158_hbm_bench_bd_hbm_bench_0_0_hbm_bench_top |      22793 |      21785 |    1008 |    0 | 19121 |      0 |      0 |    0 |          0 |
++-----------------------------+------------------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+
+

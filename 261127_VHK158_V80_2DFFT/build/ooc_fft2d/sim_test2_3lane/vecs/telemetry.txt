@@ -1,0 +1,8 @@
+num_lanes=3
+num_frames=2
+total_cycles=3200462
+steady_frame_cycles=1048576
+wr_fifo_max_beats=160
+rd_fifo_min_beats=0
+axi_wr_stall_cycles=532980
+axi_rd_stall_cycles=6144

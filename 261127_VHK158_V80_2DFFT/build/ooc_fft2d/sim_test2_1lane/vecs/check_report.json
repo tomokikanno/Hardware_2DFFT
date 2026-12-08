@@ -1,0 +1,48 @@
+{
+  "telemetry": {
+    "num_lanes": 1,
+    "num_frames": 2,
+    "total_cycles": 3199430,
+    "steady_frame_cycles": 1048576,
+    "wr_fifo_max_beats": 128,
+    "rd_fifo_min_beats": 0,
+    "axi_wr_stall_cycles": 2048,
+    "axi_rd_stall_cycles": 2048
+  },
+  "fps_at_400mhz": 381.47,
+  "results": [
+    {
+      "lane": 0,
+      "frame": 0,
+      "desc": "2D_multi_sinusoid",
+      "sqnr_db": 50.84,
+      "max_abs_err_lsb": 3.021,
+      "hw_peak": [
+        17,
+        43
+      ],
+      "ref_peak": [
+        17,
+        43
+      ],
+      "pass": true
+    },
+    {
+      "lane": 0,
+      "frame": 1,
+      "desc": "2D_fresnel_chirp_plus_impulse_tone",
+      "sqnr_db": 59.08,
+      "max_abs_err_lsb": 3.825,
+      "hw_peak": [
+        257,
+        129
+      ],
+      "ref_peak": [
+        257,
+        129
+      ],
+      "pass": true
+    }
+  ],
+  "all_pass": true
+}

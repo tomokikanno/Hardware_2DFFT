@@ -1,0 +1,8 @@
+[CHECK] Lane 0 Frame 0 (2D_multi_sinusoid): SQNR = 50.84 dB, max_err = 3.02 LSB, peak = (17, 43) (ref (17, 43)) -> PASS
+[CHECK] Lane 0 Frame 1 (2D_fresnel_chirp_plus_impulse_tone): SQNR = 59.08 dB, max_err = 3.82 LSB, peak = (257, 129) (ref (257, 129)) -> PASS
+[CHECK] Lane 1 Frame 0 (2D_multi_sinusoid): SQNR = 50.47 dB, max_err = 3.02 LSB, peak = (89, 137) (ref (89, 137)) -> PASS
+[CHECK] Lane 1 Frame 1 (2D_fresnel_chirp_plus_impulse_tone): SQNR = 59.08 dB, max_err = 3.27 LSB, peak = (521, 389) (ref (521, 389)) -> PASS
+[CHECK] Lane 2 Frame 0 (2D_multi_sinusoid): SQNR = 52.62 dB, max_err = 2.10 LSB, peak = (331, 727) (ref (331, 727)) -> PASS
+[CHECK] Lane 2 Frame 1 (2D_fresnel_chirp_plus_impulse_tone): SQNR = 59.05 dB, max_err = 2.89 LSB, peak = (769, 911) (ref (769, 911)) -> PASS
+[CHECK] Steady-State Frame Interval = 1048576 clks (381.47 fps @ 400 MHz)
+[CHECK] ALL VERIFICATION CHECKS PASSED!

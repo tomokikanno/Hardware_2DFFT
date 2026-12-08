@@ -1,0 +1,33 @@
+
+****** xsim v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Fri Nov 27 15:45:49 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/tb_hbm_bench_tg_sim/xsim_script.tcl
+# xsim {tb_hbm_bench_tg_sim} -autoloadwcfg -runall
+Time resolution is 1 ps
+run -all
+========================================================================
+ VHK158 HBM2e Benchmark Traffic Generator xsim Verification (@ 400 MHz)
+========================================================================
+[PASS] Test 0a: Global CSR ID=0x48424D31 ('HBM1'), 400MHz, 6 Ports verified.
+[PASS] Test 0b: 4 KiB AXI boundary auto-alignment verified (zero boundary crossings).
+[PASS] Test 1a: Responder Timing Model -> Page Hit RD Lat = 40 cyc, Row Conflict RD Lat = 60 cyc (+20 cyc)
+[PASS] Test 1b: 4 MiB (1,024 x 4KiB tiles = 131,072 beats) XOR Write + Transposed Readback PRBS prbs_err_cnt == 0!
+[PASS] Test 1c: PRBS Checker single-bit fault injection detected accurately (prbs_err_cnt == 1).
+  [Std +128KiB] BankMask=0x01 (1/8 banks!) RowConflicts=63/64 | Cyc=9494 | BW=11.04 GB/s | W_Stall=1227 | AvgLat=1119.6 MaxLat=1197 | SimFIFO_Max=9
+  [XOR Swizzle] BankMask=0xff (8/8 banks!) HiddenRowChanges=56 | Cyc=8234 | BW=12.73 GB/s | W_Stall=7 | AvgLat=970.8 MaxLat=1057 | SimFIFO_Max=4
+[PASS] Test 2: XOR Bank-Swizzling improved Write BW from 11.04 -> 12.73 GB/s and cut W_Stall from 1227 -> 7 cyc!
+[PASS] Test 3: Duplex PC Comparison -> Same-PC R+W = 11.34 GB/s (9246 cyc) vs Split PC0/PC1 R+W = 25.34 GB/s (4138 cyc)!
+[PASS] Test 4: Simultaneous 6-Port start_all R+W + PRBS Check -> GBL_ELAPSED=4202 cyc, Aggregate BW = 149.73 GB/s, Errors=0!
+========================================================================
+ ALL xsim VERIFICATION TESTS PASSED SUCCESSFULLY!
+========================================================================
+$finish called at time : 764351250 ps : File "/mnt/work/shuto/VHK158/tb/bench/tb_hbm_bench_tg.sv" Line 966
+exit
+INFO: xsimkernel Simulation Memory Usage: 528736 KB (Peak: 568908 KB), Simulation CPU Usage: 3310 ms
+INFO: [Common 17-206] Exiting xsim at Fri Nov 27 15:45:55 2026...

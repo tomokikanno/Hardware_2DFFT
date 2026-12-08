@@ -1,0 +1,17 @@
+{
+  "N": 1024,
+  "num_lanes": 1,
+  "num_frames": 2,
+  "frames": {
+    "0_0": {
+      "desc": "2D_multi_sinusoid",
+      "expected_peak_kr": 17,
+      "expected_peak_kc": 43
+    },
+    "0_1": {
+      "desc": "2D_fresnel_chirp_plus_impulse_tone",
+      "expected_peak_kr": 257,
+      "expected_peak_kc": 129
+    }
+  }
+}
