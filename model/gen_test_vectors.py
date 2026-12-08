@@ -7,7 +7,7 @@ Target platforms: Versal HBM VHK158 (xcvh1582) / Alveo V80 (xcv80)
 Couples fft2d_fixed_model.py and tile_transpose_sim.py end-to-end:
   Row 1D-FFT -> Stage 1..4 Cycle-Accurate HBM Tile Transpose -> Column 1D-FFT
 and emits $readmemh-compatible deterministic hex vectors + SHA-256/CRC32 manifest in:
-  /mnt/work/shuto/VHK158/model/vectors/
+  model/vectors/
 
 Generates:
   1. Compact 64x64 (TILE=8x8) full stage-by-stage golden vectors (fast RTL regression)

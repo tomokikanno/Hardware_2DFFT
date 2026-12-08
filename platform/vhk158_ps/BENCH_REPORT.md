@@ -153,15 +153,15 @@ All timing constraints are **100% MET** (`0` failing endpoints) across Post-Synt
 1. **Generate Hardware PDI (when ready to flash VHK158)**:
    ```bash
    /tools/Xilinx/2025.2/Vivado/bin/vivado -mode batch \
-     -source /mnt/work/shuto/VHK158/platform/vhk158_ps/build_vhk158_bench.tcl \
+     -source platform/vhk158_ps/build_vhk158_bench.tcl \
      -tclargs --pdi
    ```
-   Outputs `/mnt/work/shuto/VHK158/platform/vhk158_ps/vhk158_hbm_bench.pdi` and `.xsa`.
+   Outputs `platform/vhk158_ps/vhk158_hbm_bench.pdi` and `.xsa`.
 
 2. **Execute Automated Experiments 1–4 & Export CSV over USB-JTAG**:
    Set VHK158 `SW1` to JTAG boot mode (`0000`, per UG1611), connect USB-C JTAG, power on, and run:
    ```bash
    /tools/Xilinx/2025.2/Vivado/bin/xsdb \
-     /mnt/work/shuto/VHK158/platform/vhk158_ps/run_hbm_bench_xsdb.tcl
+     platform/vhk158_ps/run_hbm_bench_xsdb.tcl
    ```
-   Results are logged to `/mnt/work/shuto/VHK158/platform/vhk158_ps/hbm_bench_results.csv`.
+   Results are logged to `platform/vhk158_ps/hbm_bench_results.csv`.

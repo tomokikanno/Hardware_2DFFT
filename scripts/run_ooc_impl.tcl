@@ -17,7 +17,8 @@ if {[llength $argv] >= 2} { set num_lanes [lindex $argv 1] }
 if {[llength $argv] >= 3} { set run_name  [lindex $argv 2] }
 if {[llength $argv] >= 4} { set do_route  [lindex $argv 3] }
 
-set root_dir "/mnt/work/shuto/VHK158"
+# リポジトリのルート（このスクリプトの1つ上）
+set root_dir [file normalize [file join [file dirname [info script]] ..]]
 set run_dir  "$root_dir/build/ooc_fft2d/$run_name"
 set ip_dir   "$run_dir/ip"
 file mkdir $run_dir

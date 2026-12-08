@@ -6,7 +6,7 @@
 set_param general.maxThreads 4
 
 set part_name "xcvh1582-vsva3697-2MP-e-S"
-set out_dir   "/mnt/work/shuto/VHK158/build/ooc_fft2d/ip"
+set out_dir   [file normalize [file join [file dirname [info script]] .. build ooc_fft2d ip]]
 
 if {[llength $argv] >= 1} {
   set part_name [lindex $argv 0]

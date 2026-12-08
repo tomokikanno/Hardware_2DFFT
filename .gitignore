@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# Vivado / xsim の作業ファイル
+.Xil/
+xsim.dir/
+*.jou
+*.pb
+*.wdb
+*.dcp
+webtalk*
+vivado*.str
+usage_statistics_webtalk.*
+
+# スクリプトが生成する中間物（IP・C モデル・シミュレーション入力）
+build/ooc_fft2d/ip/
+build/ooc_fft2d/*/ip/
+build/ooc_fft2d/cmodel/
+
+# 実機ベンチの生成物
+platform/vhk158_ps/*.pdi
+platform/vhk158_ps/*.xsa
+platform/vhk158_ps/hbm_bench_results.csv
+
+# Verilator
+obj_dir/

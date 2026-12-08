@@ -10,10 +10,13 @@
 # =============================================================================
 set -euo pipefail
 
-ROOT_DIR="/mnt/work/shuto/VHK158"
+# リポジトリのルート（このスクリプトの1つ上）と Vivado のインストール先。
+# XILINX_ROOT は環境変数で上書き可能（例: XILINX_ROOT=/opt/Xilinx/2025.2）。
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 BUILD_DIR="${ROOT_DIR}/build/ooc_fft2d"
-VIVADO_BIN="/tools/Xilinx/2025.2/Vivado/bin"
-CMODEL_ZIP="/tools/Xilinx/2025.2/data/ip/xilinx/xfft_v9_1/cmodel/xfft_v9_1_bitacc_cmodel_lin64.zip"
+XILINX_ROOT="${XILINX_ROOT:-/tools/Xilinx/2025.2}"
+VIVADO_BIN="${XILINX_ROOT}/Vivado/bin"
+CMODEL_ZIP="${XILINX_ROOT}/data/ip/xilinx/xfft_v9_1/cmodel/xfft_v9_1_bitacc_cmodel_lin64.zip"
 
 mkdir -p "${BUILD_DIR}/cmodel"
 unzip -oq "${CMODEL_ZIP}" -d "${BUILD_DIR}/cmodel"
@@ -35,7 +38,7 @@ RTL_SRCS=(
 echo "=== [1/4] Test 1: 3-Frame 1024x1024 Transpose Bit-Exactness + 2000-clk HBM Stall ==="
 mkdir -p "${BUILD_DIR}/sim_test1"
 pushd "${BUILD_DIR}/sim_test1" > /dev/null
-"${VIVADO_BIN}/xvlog" -nolog "/tools/Xilinx/2025.2/Vivado/data/verilog/src/glbl.v"
+"${VIVADO_BIN}/xvlog" -nolog "${XILINX_ROOT}/Vivado/data/verilog/src/glbl.v"
 "${VIVADO_BIN}/xvlog" -sv -nolog "${RTL_SRCS[@]}" \
   "${ROOT_DIR}/tb/core/axi_hbm_behav_model.sv" \
   "${ROOT_DIR}/tb/core/tb_transpose_1024.sv"
@@ -62,7 +65,7 @@ for LANES in 1 3; do
   cp -f "${BUILD_DIR}/sim_dpic_check/libxfft_dpic.so" "${SIM_DIR}/"
   python3 "${ROOT_DIR}/scripts/verify_fft2d_xsim.py" gen --dir "${SIM_DIR}/vecs" --num-lanes "${LANES}" --num-frames 2
   pushd "${SIM_DIR}" > /dev/null
-  "${VIVADO_BIN}/xvlog" -nolog "/tools/Xilinx/2025.2/Vivado/data/verilog/src/glbl.v"
+  "${VIVADO_BIN}/xvlog" -nolog "${XILINX_ROOT}/Vivado/data/verilog/src/glbl.v"
   "${VIVADO_BIN}/xvlog" -sv -nolog "${ROOT_DIR}/tb/core/xfft_1024_fixed_dpic.sv" \
     "${RTL_SRCS[@]}" \
     "${ROOT_DIR}/tb/core/axi_hbm_behav_model.sv" \

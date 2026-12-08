@@ -134,9 +134,9 @@ Under Vivado 2025.2 default `ROW_BANK_COLUMN_BGO` (`15RA-1SID-2BA-1BG-5CA-1BG` f
 
 ---
 
-## 4. Golden RTL Test Vectors & Checksums (`/mnt/work/shuto/VHK158/model/vectors/`)
+## 4. Golden RTL Test Vectors & Checksums (`model/vectors/`)
 
-Generated deterministically by `python3 /mnt/work/shuto/VHK158/model/gen_test_vectors.py` (full metadata in `vectors/manifest_checksums.json`):
+Generated deterministically by `python3 model/gen_test_vectors.py` (full metadata in `vectors/manifest_checksums.json`):
 
 | Vector File | Dimensions / Format | Elements | CRC32 | SHA-256 (prefix) |
 | :--- | :--- | ---: | :---: | :--- |
@@ -168,7 +168,7 @@ Generated deterministically by `python3 /mnt/work/shuto/VHK158/model/gen_test_ve
 ## 5. Reproduction Commands
 
 ```bash
-python3 /mnt/work/shuto/VHK158/model/fft2d_fixed_model.py
-python3 /mnt/work/shuto/VHK158/model/tile_transpose_sim.py
-python3 /mnt/work/shuto/VHK158/model/gen_test_vectors.py
+python3 model/fft2d_fixed_model.py
+python3 model/tile_transpose_sim.py
+python3 model/gen_test_vectors.py
 ```
