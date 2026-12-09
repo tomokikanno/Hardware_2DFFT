@@ -39,8 +39,11 @@ package fft2d_pkg;
   parameter int unsigned AXIL_DATA_W      = 32;
 
   // Default Fixed-Point Scaling Schedule (5 Radix-4 stages for N=1024):
-  // 2'b01 per stage => shift right by 1 bit per stage => /32 = 1/sqrt(1024) per 1D pass
-  parameter logic [9:0]  DEFAULT_SCALE_SCH = 10'b01_01_01_01_01; // 10'h155
+  // {S4,S3,S2,S1,S0} = [2,2,2,1,1] from Stage 0 => /256 per 1D pass.
+  // Recommended in model/MODEL_REPORT.md for diffraction holography:
+  // 0 overflows, complex PSNR 68.42 dB on the synthetic RGBD Fresnel field.
+  // (The former default 0x155 = [1,1,1,1,1] overflows 93,481 times on it.)
+  parameter logic [9:0]  DEFAULT_SCALE_SCH = 10'b01_01_10_10_10; // 10'h16A
 
   // ---------------------------------------------------------------------------
   // Complex Sample Type ({im[15:0], re[15:0]})
